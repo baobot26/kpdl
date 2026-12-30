@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Tổng hợp lý thuyết, 10 video ngắn trực quan 9:16 và 80 câu hỏi luyện tập ôn thi cuối kỳ môn Khai phá dữ liệu.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://baobot26.github.io/kpdl/">
+<meta property="og:title" content="Khai phá dữ liệu · Ôn thi cuối kỳ">
+<meta property="og:description" content="10 bài lý thuyết, 10 video ngắn 9:16 thuyết minh tiếng Việt, 80 câu luyện tập và đề thi thử 20 câu.">
+<meta property="og:image" content="https://baobot26.github.io/kpdl/videos/posters/01-gioi-thieu-kpdl.jpg">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="1280">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308786c'/%3E%3Cpath d='M12 22l20-10 20 10-20 10zM12 32l20 10 20-10M12 42l20 10 20-10' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<title>Khai phá dữ liệu · Ôn thi cuối kỳ</title>
+<div id="app"></div>
+<script type="text/plain" id="course">
+#Giới thiệu khai phá dữ liệu|Từ dữ liệu thô đến tri thức có ích cho việc ra quyết định.|1.KPDL - Gioi thieu
+Khai phá dữ liệu là gì?|6–18|Khai phá dữ liệu (Data Mining) là quá trình tìm các mẫu, quy luật hoặc mối quan hệ có ý nghĩa trong những tập dữ liệu lớn. Một mẫu có giá trị khi đủ tin cậy, mới, hữu ích và có thể hiểu được.|Khi dữ liệu giao dịch tăng nhanh, người quản lý khó đọc từng hóa đơn. Thuật toán có thể phát hiện các sản phẩm thường được mua cùng nhau để đề xuất cách bố trí hàng.|Ví dụ • Truy vấn cho biết hôm qua bán bao nhiêu gói cà phê. Khai phá giúp tìm những mặt hàng thường đi kèm cà phê.
+KDD và quy trình CRISP-DM|18–26|KDD (khám phá tri thức trong cơ sở dữ liệu) bao gồm chọn dữ liệu, làm sạch, biến đổi, khai phá và diễn giải kết quả. Theo nghĩa hẹp, khai phá là bước dùng thuật toán để tìm mẫu.|CRISP-DM bắt đầu từ mục tiêu nghiệp vụ. Sau khi đánh giá, có thể quay lại chuẩn bị dữ liệu nếu mô hình chưa đáp ứng mục tiêu. Triển khai còn bao gồm đưa kết quả vào quy trình làm việc.|6 pha • Hiểu nghiệp vụ → Hiểu dữ liệu → Chuẩn bị dữ liệu → Mô hình hóa → Đánh giá → Triển khai.
+Dữ liệu và các dạng bài toán|28–41|Một dòng trong bảng thường là đối tượng, một cột là thuộc tính. Khi đếm đặc trưng đầu vào, loại cột mã định danh và nhãn cần dự đoán. Giỏ hàng là tập mục, lịch sử mua là chuỗi có thứ tự, mạng xã hội là đồ thị. Cách biểu diễn quyết định thuật toán và độ đo phù hợp.|Mô tả gồm phân cụm các đối tượng tương tự, tìm luật kết hợp và tóm tắt. Dự đoán gồm phân lớp khi đầu ra là nhãn và hồi quy khi đầu ra là số liên tục. Phát hiện bất thường tìm điểm khác xa hành vi điển hình.|Phân biệt • Dự báo số tiền chi tiêu là hồi quy. Dự báo khách có rời dịch vụ hay không là phân lớp.
+Từ bài toán đến ứng dụng|42–50|Trong bán lẻ, có thể phân nhóm khách theo tần suất và giá trị mua rồi thiết kế ưu đãi cho từng nhóm. Trong viễn thông, lịch sử sử dụng kèm nhãn rời mạng cho phép huấn luyện mô hình cảnh báo.|Cần xác định đơn vị quan sát, thời điểm dự đoán, dữ liệu sẵn có lúc đó và tiêu chí thành công. Hậu xử lý gồm kiểm chứng, trực quan hóa và giải thích mẫu trước khi hành động.|Ghi nhớ • Luật mua chung gợi ý một giả thuyết. Muốn biết ưu đãi có tăng doanh thu cần đánh giá tác động riêng.
+?1|Đâu là ví dụ tìm mẫu trong dữ liệu?|*Phát hiện nhóm hàng hay mua cùng|Liệt kê hóa đơn theo ngày|*Tìm nhóm khách có thói quen giống nhau|Đổi tên một cột|Luật kết hợp và phân cụm phát hiện cấu trúc trong dữ liệu.
+?2|Pha nào mở đầu CRISP-DM?|Chuẩn bị dữ liệu|*Hiểu nghiệp vụ|Triển khai|Đánh giá|Mục tiêu nghiệp vụ định hướng việc thu thập và đánh giá dữ liệu.
+?2|Đâu là các bước thuộc KDD theo nghĩa rộng?|*Chọn dữ liệu|*Chuyển dạng dữ liệu|*Diễn giải mẫu|Chỉ chạy thuật toán|KDD bao quát cả trước và sau khai phá.
+?3|Bài toán nào có đầu ra là nhãn lớp?|Dự báo nhiệt độ theo °C|*Nhận diện thư rác|*Dự báo có rời mạng hay không|Ước lượng giá nhà|Hai bài toán nhị phân có tập nhãn rời rạc.
+?3|Chọn nhận định đúng về dữ liệu.|*Đồ thị mô tả liên kết|Giỏ hàng dạng tập luôn giữ thứ tự mua|*Chuỗi có thứ tự|Mỗi cột luôn là một khách hàng|Đồ thị có cạnh, chuỗi giữ thứ tự, tập mục không giữ thứ tự.
+?4|Điều gì cần làm khi đánh giá mẫu khai phá?|*Xem xét tính hữu ích|Coi mọi tương quan là nhân quả|*Kiểm chứng độ tin cậy|Luôn triển khai ngay|Độ tin cậy và giá trị sử dụng đều cần được xem xét.
+=2|CRISP-DM có bao nhiêu pha chính?|6|Đếm từ hiểu nghiệp vụ đến triển khai.
+=3|Bảng có 12 cột gồm 1 mã định danh, 1 nhãn và các đặc trưng. Bỏ mã và nhãn thì còn bao nhiêu đặc trưng?|10|12 − 1 − 1 = 10.
+#Hiểu dữ liệu|Nhận diện thang đo, mô tả phân bố và kiểm tra quan hệ giữa các biến.|2. Hieu du lieu
+Thuộc tính và thang đo|4–23|Định danh chỉ phân biệt nhóm, thứ bậc có thứ tự nhưng chưa chắc cách đều. Nhị phân có hai trạng thái, có thể bất đối xứng nếu sự hiện diện quan trọng hơn sự vắng mặt.|Thang khoảng có hiệu mang nghĩa nhưng mốc 0 quy ước (°C). Thang tỉ lệ có 0 thực (khối lượng). Rời rạc nhận giá trị đếm được, liên tục có thể nhận mọi giá trị trong khoảng.|Dễ nhầm • Mã sinh viên viết bằng số vẫn là định danh. Trung bình các mã không mô tả sinh viên điển hình.
+Cấu trúc và giả định khi khám phá|25–48|Đơn biến xem phân bố một biến, nhị biến xem quan hệ giữa hai biến, đa biến xét đồng thời nhiều thuộc tính. i.i.d. nghĩa là các quan sát độc lập và cùng phân phối.|Chuỗi thời gian có thể tự tương quan. Chuỗi ký hiệu giữ trật tự. Dữ liệu không gian có quan hệ lân cận, dữ liệu không–thời gian thêm yếu tố thời điểm. Đồ thị mô tả đỉnh và cạnh.|Ví dụ • Khi dự báo ngày mai, chia tập theo thời gian giúp tránh dùng dữ liệu tương lai để học quá khứ.
+Xu hướng trung tâm|51–60|Mean là tổng chia số phần tử. Trung vị là giá trị giữa sau sắp xếp, lấy trung bình hai số giữa nếu n chẵn. Mode là giá trị có tần suất cao nhất, có thể có nhiều mode.|Trung điểm khoảng là (min + max)/2. Mean và trung điểm dễ bị kéo bởi ngoại lệ. Với phân bố lệch phải điển hình, mean thường lớn hơn trung vị.|Trung bình có trọng số • x̄ = Σwᵢxᵢ / Σwᵢ. Với điểm 6 và 9 có trọng số 1 và 2, kết quả là 8.
+Độ phân tán và biểu đồ hộp|62–81|Range = max − min. Ba tứ phân vị Q1, Q2, Q3 ứng với 25%, 50%, 75%. Tóm tắt năm số thêm min và max. Hộp trải từ Q1 đến Q3, vạch giữa là Q2. Râu kiểu Tukey đến quan sát xa nhất còn trong hàng rào.|Phương sai tổng thể là trung bình bình phương độ lệch so với μ. Phương sai mẫu hiệu chỉnh chia tổng bình phương độ lệch so với x̄ cho n − 1. Độ lệch chuẩn là căn phương sai và cùng đơn vị với dữ liệu.|IQR = Q3 − Q1 • Điểm dưới Q1 − 1,5 × IQR hoặc trên Q3 + 1,5 × IQR là ngoại lệ tiềm năng.
+Pearson, Spearman và kiểm định χ²|84–106|Pearson r = cov(X,Y)/(σXσY) đo liên hệ tuyến tính từ −1 đến 1 khi hai độ lệch chuẩn khác 0. Spearman là Pearson trên thứ hạng, dùng hạng trung bình khi hòa, phù hợp liên hệ đơn điệu. Tương quan không chứng minh nhân quả.|Với hai biến phân loại, H₀ là độc lập. Lập bảng chéo, tính số kỳ vọng E = tổng hàng × tổng cột / N. Khi điều kiện xấp xỉ phù hợp, bác bỏ H₀ nếu p nhỏ hơn mức ý nghĩa.|χ² = Σ(O − E)²/E • Bậc tự do = (số hàng − 1)(số cột − 1). O là số quan sát trong ô.
+?1|Thuộc tính nào có thang tỉ lệ?|Nhiệt độ °C|*Khối lượng theo kg|Mã vùng|*Chiều dài theo m|Khối lượng và chiều dài có mốc 0 thực.
+?5|Chọn phát biểu đúng về tương quan.|*Spearman dùng hạng|Pearson bằng 0 chứng minh độc lập|*Pearson đo quan hệ tuyến tính|Tương quan cao chứng minh nhân quả|Quan hệ phi tuyến vẫn có thể cho r bằng 0.
+?3,4|Đại lượng nào ít bị ảnh hưởng bởi một giá trị cực lớn trong mẫu lớn?|Mean|Range|*Trung vị|*IQR|Các phân vị dựa vào vị trí sau sắp xếp.
+?5|Giả thuyết H₀ của kiểm định độc lập χ² là gì?|Hai trung bình bằng nhau|*Hai biến độc lập|Hai biến có quan hệ nhân quả|Hai biến đều chuẩn|Tần số kỳ vọng được tính theo giả định độc lập.
+=3|Trung vị của 10, 1, 3, 7, 2, 20 bằng bao nhiêu?|5|Dãy đã sắp là 1, 2, 3, 7, 10, 20. Lấy (3 + 7)/2.
+=4|Q1 = 10, Q3 = 18. Hàng rào trên theo quy tắc 1,5 IQR bằng bao nhiêu?|30|18 + 1,5 × (18 − 10) = 30.
+=4|Phương sai mẫu hiệu chỉnh của 2, 4, 6 là bao nhiêu?|4|Trung bình 4, tổng bình phương độ lệch 8, chia cho 2.
+=5|Bảng chéo 3 hàng và 4 cột có bao nhiêu bậc tự do khi kiểm định độc lập?|6|(3 − 1)(4 − 1) = 6.
+#Tiền xử lý dữ liệu|Làm sạch, tích hợp, chuyển dạng và lấy mẫu trước khi xây dựng mô hình.|3. Tien xu ly du lieu
+Giá trị thiếu, sai và nhiễu|4–28|Phân biệt ô không áp dụng với dữ liệu bị mất. Có thể loại dòng, điền hằng, mean, median, mode, thống kê theo nhóm hoặc dự đoán bằng mô hình. Xóa dòng có thể gây lệch nếu việc thiếu mang tính hệ thống.|Kiểm tra kiểu, miền giá trị và ràng buộc nghiệp vụ. Làm mịn bằng hồi quy hoặc sắp xếp rồi chia thùng và thay bằng trung bình, trung vị hay biên gần nhất. Cần xác minh ngoại lệ trước khi xóa.|Ví dụ • Thùng [2, 4, 9] làm mịn theo trung bình thành [5, 5, 5]. Theo biên gần nhất thành [2, 2, 9].
+Tích hợp và chuyển dạng|30–50|Ghép đúng thực thể giữa các nguồn, thống nhất tên cột, đơn vị và mã hóa. Kiểm tra trùng bản ghi, thuộc tính suy ra được và xung đột giá trị.|Chia đồng độ rộng dùng (max − min)/k. Đồng độ sâu nhắm tới số mẫu gần bằng nhau. Equi-log chia đều trên thang log cho số dương. Có thể chia theo cụm, mã hóa one-hot, biến văn bản thành tần suất hoặc chuỗi thành ký hiệu.|Xây dựng đặc trưng • Cộng giao dịch theo tháng là tổng hợp. Lấy doanh thu chia số đơn tạo giá trị đơn trung bình.
+Chuẩn hóa và phân cấp|51–57|Min–max về [0,1] dùng (x − min)/(max − min). Đổi sang [a,b] bằng cách nhân kết quả với b − a rồi cộng a. Z-score đo số độ lệch chuẩn so với trung bình. Cần xử lý riêng cột hằng.|Co giãn thập phân chia x cho 10ʲ với j nguyên không âm nhỏ nhất sao cho mọi trị tuyệt đối sau chia dưới 1. Phân cấp khái niệm khái quát từ phường lên tỉnh, thành phố rồi quốc gia.|z = (x − μ)/σ • Ước lượng tham số trên tập huấn luyện, dùng lại cho tập kiểm tra để tránh rò rỉ dữ liệu.
+Giảm chiều và giảm cỡ|59–70|PCA định tâm dữ liệu, chuẩn hóa khi thang đo khác nhau, tìm vector riêng của ma trận hiệp phương sai rồi chiếu lên các hướng trực giao có trị riêng lớn nhất. Tỉ lệ phương sai giữ lại bằng tổng trị riêng được chọn chia tổng trị riêng.|Chọn thuộc tính giữ các cột gốc. Chọn tiến bắt đầu rỗng rồi thêm, loại lùi bắt đầu đủ rồi bỏ. Histogram lưu tần số theo thùng để xấp xỉ phân bố.|So sánh • Có 2ᵈ tập con của d thuộc tính kể cả tập rỗng. Tìm kiếm tham lam giảm chi phí nhưng có thể bỏ lỡ nghiệm tốt nhất.
+Các phương pháp lấy mẫu|71–97|Ngẫu nhiên đơn cho các mẫu cùng kích thước cơ hội như nhau. Phân tầng lấy từ từng tầng. Lấy mẫu cụm chọn một số cụm rồi khảo sát toàn bộ hoặc lấy tiếp qua nhiều giai đoạn. Hệ thống chọn điểm đầu ngẫu nhiên rồi cách k đơn vị, cần chú ý chu kỳ.|Mẫu phi xác suất gồm thuận tiện, phán đoán của chuyên gia, hạn ngạch theo nhóm và quả cầu tuyết qua giới thiệu. Đạt hạn ngạch chưa đảm bảo chọn ngẫu nhiên trong nhóm.|Ví dụ • Lấy 10 người ở mỗi lớp là phân tầng nếu chọn ngẫu nhiên. Chọn ngẫu nhiên 3 lớp rồi hỏi cả lớp là lấy mẫu cụm.
+?1|Khi xử lý dữ liệu thiếu, nhận định nào đúng?|*Có thể điền trung vị khi dữ liệu lệch|Luôn phải xóa dòng|*Cần kiểm tra lý do thiếu|Dùng cả tập kiểm tra để tính mean huấn luyện|Lý do thiếu ảnh hưởng lựa chọn cách xử lý.
+?4|Phương pháp nào tạo các trục mới trực giao theo phương sai?|Loại lùi|*PCA|Chọn tiến|Lấy mẫu cụm|PCA tạo tổ hợp tuyến tính của các biến.
+?5|Đâu là lấy mẫu phi xác suất?|*Thuận tiện|Ngẫu nhiên đơn|*Quả cầu tuyết|*Hạn ngạch không ngẫu nhiên|Các cách này không xác định xác suất chọn theo thiết kế ngẫu nhiên.
+?2,3|Chọn phát biểu đúng về chuyển dạng.|*One-hot tạo cột chỉ báo|Đồng độ sâu luôn có khoảng rộng bằng nhau|*Chuẩn hóa có thể thay đổi láng giềng gần nhất|Z-score luôn nằm trong [0,1]|Đổi tỉ lệ làm thay đổi đóng góp từng chiều vào khoảng cách.
+=3|Min–max về [0,1] với min = 10, max = 50, x = 20 cho giá trị nào?|0.25|(20 − 10)/(50 − 10) = 0,25.
+=3|x = 42, μ = 50, σ = 4. Tính z-score.|-2|(42 − 50)/4 = −2.
+=2|Chia [5, 65] thành 6 khoảng đồng độ rộng. Mỗi khoảng rộng bao nhiêu?|10|(65 − 5)/6 = 10.
+=4|PCA có các trị riêng 6, 3, 1. Giữ hai thành phần lớn nhất thì giữ bao nhiêu phần trăm phương sai?|90|100 × (6 + 3)/(6 + 3 + 1) = 90.
+#Luật kết hợp|Tìm tập mục phổ biến và đánh giá mức độ liên hệ giữa các mặt hàng.|4. Luat ket hop
+Tập mục, support và confidence|2–21|Mỗi giao dịch có mã TID và một tập mục. Độ hỗ trợ tuyệt đối của X là số giao dịch chứa toàn bộ X. Chia cho tổng N được hỗ trợ tương đối s(X). Tập phổ biến đạt ngưỡng minsup. Từ một tập k mục, có 2ᵏ − 2 cách chọn vế trái khác rỗng và khác cả tập. Các mục còn lại tạo vế phải.|Luật X → Y có hai vế không rỗng, rời nhau. Tìm tập phổ biến trước rồi tách thành luật đạt minconf. Đảo chiều giữ support nhưng có thể đổi confidence.|Support = s(X ∪ Y) • Confidence = s(X ∪ Y)/s(X). Trong 100 đơn, 40 có X, 30 có cả hai thì support là 30% và confidence là 75%.
+Vét cạn và Apriori|23–40|Với d mục có 2ᵈ − 1 tập khác rỗng. Mọi tập con của tập phổ biến cũng phổ biến vì thêm điều kiện chỉ có thể làm giảm hoặc giữ nguyên số giao dịch thỏa mãn.|Apriori đếm mục đơn, tự nối các tập phổ biến cỡ k có tiền tố phù hợp, loại ứng viên có tập con cỡ k không phổ biến rồi quét đếm. Dừng khi không còn tập mới. Nhiều ứng viên và nhiều lần quét là điểm yếu.|Cắt tỉa • Nếu {A,C} không phổ biến thì loại {A,B,C} ngay. Chiều ngược lại không đúng.
+FP-Growth và các cách biểu diễn|42–60|Đếm mục, bỏ mục hiếm, sắp mỗi giao dịch theo cùng thứ tự tần suất giảm dần. Chèn vào FP-tree, dùng chung tiền tố và tăng bộ đếm. Bảng đầu mục nối các nút cùng nhãn.|Với từng hậu tố, lấy các đường tiền tố kèm số đếm làm cơ sở mẫu điều kiện, dựng cây điều kiện và khai phá đệ quy. FP-Growth tránh sinh ứng viên tường minh nhưng có thể tốn bộ nhớ khi ít tiền tố chung.|ECLAT • Lưu tập TID theo từng mục và giao các tập để đếm. DIC đếm động, H-Mine dùng liên kết, LCM tìm tập phổ biến đóng.
+Đánh giá và ứng dụng luật|63–92|Lift = confidence/s(Y). Mốc 1 biểu thị độc lập theo tần suất quan sát, trên 1 là liên hệ dương, dưới 1 là âm. Confidence cao có thể chỉ vì Y rất phổ biến.|Conviction = (1 − s(Y))/(1 − confidence) khi mẫu khác 0. Improve so sánh confidence với luật có vế trái đơn giản hơn để xem thêm điều kiện có ích không. Khi tư vấn hoặc phân tích rời mạng cần xét cả độ phủ và khả năng hành động.|Ví dụ • Confidence 80% nhưng Y xuất hiện trong 90% giao dịch cho lift ≈ 0,89. Biết X làm xác suất quan sát Y thấp hơn mức nền.
+?2|Nếu {A,B} không phổ biến, có thể kết luận gì?|*{A,B,C} không phổ biến|A không phổ biến|B không phổ biến|*Mọi tập chứa cả A và B đều không phổ biến|Support không tăng khi thêm mục.
+?3|Thuật toán nào dùng phép giao tập TID theo chiều dọc?|Apriori chuẩn|FP-Growth|*ECLAT|ID3|ECLAT giao các danh sách mã giao dịch.
+?3|Chọn nhận định đúng về FP-Growth.|*Nén các tiền tố chung|Phải sinh đủ mọi tập con trước|*Dùng cây điều kiện|Không cần đếm tần suất|Đường tiền tố và số đếm được dùng trong từng bài toán con.
+?1,4|Khi đảo chiều luật với hai vế có support dương, đại lượng nào luôn giữ nguyên?|*Support|Confidence|*Lift|Conviction|Lift = s(X ∪ Y)/(s(X)s(Y)) đối xứng.
+=1|200 đơn có 30 đơn chứa cả A và B. Support tương đối của A → B bằng bao nhiêu, viết dạng thập phân?|0.15|30/200 = 0,15.
+=1|80 đơn có A, 48 đơn có cả A và B. Confidence của A → B bằng bao nhiêu phần trăm?|60|100 × 48/80 = 60.
+=4|Confidence = 0,6 và support vế phải = 0,3. Tính lift.|2|0,6/0,3 = 2.
+=1|Từ một tập gồm 4 mục, có bao nhiêu luật có hợp hai vế bằng đúng tập này, trước khi lọc minconf?|14|Có 2⁴ cách chọn vế trái, loại tập rỗng và tập đầy đủ.
+#Phân cụm|Chọn độ đo, xây dựng cụm và đánh giá chất lượng khi chưa có nhãn.|5. Phan cum
+Độ gần giữa các đối tượng|6–22|Phân cụm hướng đến tương tự cao trong cụm và thấp giữa các cụm. Euclid = √Σ(xᵢ − yᵢ)², Manhattan = Σ∣xᵢ − yᵢ∣. Hamming đếm vị trí khác nhau trên chuỗi cùng chiều dài. Chuẩn hóa giúp tránh một biến lấn át do đơn vị.|Cosine so sánh hướng hai vector khác 0 bằng tích vô hướng chia tích độ dài. Jaccard cho hai tập có hợp khác rỗng bằng kích thước giao chia kích thước hợp. Khoảng cách thường lấy 1 trừ độ tương tự.|KL(P‖Q) = Σpᵢ log(pᵢ/qᵢ) • Độ phân kỳ này nói chung không đối xứng. Trong không gian nhiều chiều, khoảng cách gần và xa có thể khó phân biệt.
+Phân cụm phân cấp|26–35|Gộp dần bắt đầu với từng điểm riêng, ghép cặp cụm gần nhất và cập nhật khoảng cách. Tách dần đi từ một cụm lớn. Cắt cây phân cấp tại độ cao hoặc số cụm mong muốn.|Single linkage lấy khoảng cách nhỏ nhất giữa hai điểm khác cụm nên dễ nối chuỗi. Complete lấy lớn nhất, average lấy trung bình mọi cặp chéo. Gộp tham lam thường không hoàn tác.|Ví dụ • Khoảng cách chéo là 2, 4, 6, 8 thì single = 2, complete = 8 và average = 5.
+K-means và chọn k|37–48|Khởi tạo k tâm, gán mỗi điểm cho tâm gần nhất rồi cập nhật tâm bằng trung bình các điểm trong cụm. Lặp đến khi gán ổn định, dịch chuyển đủ nhỏ hoặc đạt giới hạn vòng lặp.|K-means nhạy với ngoại lệ, tỉ lệ và khởi tạo. Nên chạy nhiều lần. Phương pháp khuỷu tay tìm k mà tăng thêm cụm chỉ còn giảm SSE ít. Cụm cong hoặc có mật độ chênh lệch dễ gây khó khăn.|SSE = Σⱼ Σₓ∈Cⱼ ‖x − μⱼ‖² • Tối ưu cục bộ có thể khác nhau theo tâm ban đầu.
+DBSCAN và mật độ|50–59|Điểm lõi có ít nhất MinPts điểm trong bán kính ε, tính cả chính nó theo quy ước ở đây. Điểm biên nằm gần lõi nhưng không đủ láng giềng để làm lõi. Điểm không thuộc cụm nào là nhiễu.|Mở rộng cụm qua chuỗi điểm lõi, có thể kết thúc ở điểm biên. Hai điểm kết nối theo mật độ nếu cùng với tới được từ một điểm nguồn. DBSCAN tìm cụm hình bất kỳ mà không cần k, nhưng khó chọn một ε cho nhiều mật độ.|Dễ nhầm • Điểm biên được nhận vào cụm nhưng không tự mở rộng cụm sang các láng giềng của nó.
+Hopkins, BCubed và silhouette|61–81|Hopkins so sánh khoảng cách láng giềng của điểm ngẫu nhiên với điểm dữ liệu để xem có xu hướng tạo cụm hay không. Với quy ước tử số là tổng khoảng cách từ điểm ngẫu nhiên, gần 1 gợi ý có cụm, gần 0,5 gợi ý ngẫu nhiên.|Khi có nhãn, BCubed precision của một điểm là tỉ phần cùng lớp trong cụm của nó. Recall là tỉ phần cùng lớp được gom vào cụm đó. Lấy trung bình trên các điểm. Đánh giá ngoài xét độ thuần nhất, đầy đủ, bảo toàn cụm nhỏ và tác động của việc gom điểm nhiễu.|Silhouette • a là khoảng cách trung bình tới các điểm khác cùng cụm, b là trung bình nhỏ nhất tới một cụm khác. s = (b − a)/max(a,b). Gần 1 là tốt, gần 0 là sát biên, âm gợi ý gán nhầm.
+?1|Độ đo nào thường không đối xứng?|Manhattan|Euclid|*KL divergence|Hamming|Đổi vai trò P và Q thay đổi trọng số và tỉ số trong KL.
+?3|Chọn nhận định đúng về K-means.|*Phải xác định k|Luôn tối ưu toàn cục|*Nhạy với khởi tạo|Tâm phải là một điểm dữ liệu|Trung bình có thể không trùng bất kỳ điểm nào.
+?4|Trong DBSCAN, điều nào đúng?|*Có thể có điểm nhiễu|Phải biết số cụm|*Điểm biên có thể thuộc cụm|Mọi điểm biên đều mở rộng cụm|Chỉ điểm lõi mở rộng vùng mật độ.
+?5|Đâu là độ đo cần nhãn tham chiếu khi đánh giá cụm?|Silhouette|SSE|*BCubed precision|*BCubed recall|BCubed đối chiếu lớp thật và cụm dự đoán.
+=1|Tính khoảng cách Euclid từ (1, 2) tới (4, 6).|5|√(3² + 4²) = 5.
+=1|Tính độ tương tự Jaccard của {1,2,3} và {2,3,4}.|0.5|Giao có 2 mục, hợp có 4 mục.
+=3|Cụm một chiều có 2, 5, 8. Tâm mới của K-means là bao nhiêu?|5|(2 + 5 + 8)/3 = 5.
+=5|Với a = 2, b = 5, tính silhouette của điểm.|0.6|(5 − 2)/5 = 0,6.
+#Cây quyết định|Bài đọc thêm về thuật toán Hunt và cách chọn phép chia tốt nhất.|6. Phan lop - Doc them
+Dự đoán và thuật toán Hunt|3–19|Mỗi nút trong kiểm tra một thuộc tính, cạnh là kết quả kiểm tra, lá cho nhãn dự đoán. Một mẫu đi từ gốc tới đúng một lá nếu các nhánh đầy đủ và loại trừ nhau.|Hunt xét tập mẫu tại nút. Nếu thuần nhất, tạo lá mang lớp đó. Nếu còn lẫn lớp, chọn phép chia và đệ quy. Nếu không thể tách thêm, dự đoán theo đa số. Nhánh rỗng có thể dùng lớp đa số của cha.|Ghi nhớ • Nhiều cây có thể phân loại đúng cùng một tập huấn luyện nhưng dự đoán khác nhau trên mẫu mới.
+Điều kiện kiểm tra thuộc tính|20–26|Định danh có thể tách nhiều nhánh theo giá trị hoặc gom thành hai nhóm. Với thứ bậc, nên giữ thứ tự khi chia. Với số liên tục, thường dùng x ≤ t và x > t.|Sắp xếp các giá trị khác nhau, thử trung điểm giữa hai giá trị liên tiếp và cập nhật số đếm lớp hai phía. Chọn theo độ giảm hỗn tạp có trọng số.|Ví dụ • Với 2, 2, 6, 10 có hai ngưỡng trung điểm là 4 và 8. Không tách hai quan sát cùng giá trị 2 bằng ngưỡng.
+Gini và sai số phân lớp|27–46|Gọi pᵢ là tỉ lệ lớp i tại nút. Gini = 1 − Σpᵢ². Sai số nếu dự đoán lớp đa số là 1 − max pᵢ. Cả hai bằng 0 ở nút thuần. Sai số có thể kém nhạy với thay đổi phân bố.|Tính hỗn tạp sau chia bằng tổng hỗn tạp từng con nhân tỉ lệ mẫu đi vào con đó. So trên cùng nút cha, ưu tiên tổng nhỏ nhất.|Ví dụ • Hai nút con có 8 và 2 mẫu với Gini 0,375 và 0. Gini sau chia là 0,8 × 0,375 = 0,3.
+Entropy, information gain và gain ratio|27–49|Entropy H = −Σpᵢ log₂ pᵢ, quy ước 0 log 0 = 0. Information gain bằng entropy cha trừ entropy trung bình có trọng số của các con. Nút nhị phân cân bằng có H = 1 bit.|Gain thiên về thuộc tính nhiều giá trị như mã riêng. SplitInfo là entropy của tỉ lệ kích thước các nhánh qⱼ. Gain ratio chia gain cho SplitInfo khi mẫu dương để điều chỉnh thiên lệch này.|Gain ratio = Gain / (−Σqⱼ log₂ qⱼ) • Phân biệt pᵢ theo lớp với qⱼ theo nhánh.
+?1|Hunt có thể dừng ở đâu?|*Nút chỉ có một lớp|*Không còn phép tách hữu ích|Mọi nút có hai lớp|Chỉ khi cây cao 10 tầng|Nút thuần hoặc không thể tách thêm có thể trở thành lá.
+?2|Với thứ bậc thấp, vừa, cao, phép chia nào giữ thứ tự?|*Thấp so với vừa và cao|Vừa so với thấp và cao|*Thấp và vừa so với cao|Gộp thấp và cao để tách vừa|Hai nhóm phải là các đoạn liên tiếp trong thứ tự.
+?4|Chọn nhận định đúng về thông tin.|*Gain có thể thiên về mã riêng|Gain ratio luôn bằng gain|*SplitInfo dựa trên kích thước nhánh|Entropy nút thuần bằng 1|Gain ratio điều chỉnh theo entropy của phân hoạch.
+?3|Cách tính độ hỗn tạp sau chia nào đúng với các nhánh khác kích thước?|Trung bình đều|Chọn con thuần nhất|*Trung bình theo tỉ lệ mẫu|Cộng trực tiếp|Mỗi con đóng góp tương ứng xác suất mẫu rơi vào đó.
+=3|Nút có 3 mẫu dương và 1 âm. Tính Gini.|0.375|1 − 0,75² − 0,25² = 0,375.
+=3|Nút có 7 mẫu lớp A và 3 mẫu lớp B. Sai số dự đoán đa số dạng thập phân là bao nhiêu?|0.3|3 trong 10 mẫu bị gán sai.
+=4|Nút nhị phân cân bằng được chia thành hai lá thuần. Information gain bằng bao nhiêu bit?|1|Entropy giảm từ 1 xuống 0.
+=4|Gain = 0,3 bit và SplitInfo = 1,5 bit. Tính gain ratio.|0.2|0,3/1,5 = 0,2.
+#Phân lớp|Học từ dữ liệu có nhãn, chọn bộ phân lớp và đọc các chỉ số đánh giá.|7. Phan lop
+Học có giám sát và đánh giá|3–22|Huấn luyện ánh xạ từ đặc trưng sang nhãn, sau đó áp dụng cho mẫu mới. Phân lớp nhị phân có hai lớp, đa lớp chọn một trong nhiều lớp, đa nhãn cho phép nhiều nhãn đồng thời. Hồi quy dự đoán đại lượng liên tục.|TP và TN là dự đoán đúng dương và âm. FP là báo động giả, FN là bỏ sót. Accuracy = (TP + TN)/N có thể cao khi lệch lớp. Precision P = TP/(TP + FP), recall R = TP/(TP + FN).|F1 = 2PR/(P + R) • ROC vẽ TPR (recall) theo FPR = FP/(FP + TN) khi đổi ngưỡng. Macro lấy trung bình chỉ số từng lớp, micro gộp số đếm rồi tính.
+Cây quyết định và luật phân lớp|25–52|ID3 chọn thuộc tính có information gain lớn nhất rồi chia đệ quy. Cây sâu dễ học cả nhiễu. Tiền cắt tỉa dừng sớm, hậu cắt tỉa thay nhánh ít hữu ích bằng lá sau khi dựng cây.|Mỗi đường gốc đến lá cho một luật IF–THEN. Các điều kiện dọc đường nối bằng phép AND. Có thể học luật trực tiếp bằng cách thêm điều kiện để tăng độ chính xác, hoặc rút luật từ cây rồi bỏ điều kiện thừa như C4.5rules.|Độ phủ • Số mẫu thỏa tiền đề chia tổng mẫu. Độ chính xác luật là số thỏa cả tiền đề và kết luận chia số thỏa tiền đề.
+Bayes và Naïve Bayes|53–64|Bayes cập nhật xác suất tiên nghiệm P(C) bằng khả năng sinh dữ liệu P(x∣C). Naïve Bayes giả định các thuộc tính độc lập có điều kiện khi biết lớp. Khi so sánh lớp cho cùng x, mẫu số P(x) là chung.|Ước lượng các xác suất từ tập học, nhân với tiên nghiệm rồi chọn điểm lớn nhất. Một tần suất bằng 0 có thể triệt tiêu tích, có thể dùng làm trơn Laplace. Cộng log giúp tránh tràn dưới.|P(C∣x) = P(C)P(x∣C)/P(x) • Điểm Naïve Bayes = P(C) × ∏ᵢ P(xᵢ∣C).
+k-NN và SVM|65–70|k-NN lưu dữ liệu học, tìm k láng giềng gần nhất rồi bỏ phiếu, có thể gán trọng số cao hơn cho điểm gần. k nhỏ nhạy nhiễu, k lớn có thể làm mờ ranh giới. Thang đo ảnh hưởng trực tiếp kết quả.|SVM tuyến tính tìm siêu phẳng phân tách có biên rộng. Các vector hỗ trợ chi phối biên. Biên mềm cho phép vi phạm với chi phí phạt, kernel hỗ trợ ranh giới phi tuyến.|f(x) = wᵀx + b • Dự đoán theo dấu của f, điểm trên siêu phẳng có f = 0.
+Học bán giám sát|71–87|Kết hợp ít dữ liệu có nhãn với nhiều dữ liệu chưa nhãn. Hữu ích khi cấu trúc dữ liệu phản ánh lớp, chẳng hạn các điểm gần nhau thường cùng nhãn và biên đi qua vùng thưa. Giả định sai có thể làm giảm chất lượng.|EM luân phiên ước lượng phân bố nhãn ẩn rồi cập nhật tham số mô hình sinh. Self-training bổ sung nhãn giả tin cậy của chính mô hình. Co-training dùng hai góc nhìn để gán nhãn cho nhau. S3VM ưu tiên biên qua vùng mật độ thấp.|Rủi ro • Nhãn giả sai có thể được củng cố qua nhiều vòng. Theo dõi trên tập có nhãn độc lập và giới hạn số vòng.
+?1|Khi cần giảm bỏ sót lớp dương, chỉ số nào trực tiếp đo tỉ lệ tìm thấy trong số dương thật?|Accuracy|Precision|*Recall|FPR|Recall có mẫu số TP + FN.
+?3|Naïve Bayes dựa vào điều gì?|*Độc lập giữa các thuộc tính khi biết lớp|Mọi lớp có xác suất bằng nhau|Các biến luôn độc lập vô điều kiện|*Tiên nghiệm của lớp|Điểm dự đoán nhân tiên nghiệm với tích xác suất có điều kiện.
+?4,2|Chọn nhận định đúng về các bộ phân lớp.|*k-NN nhạy thang đo|SVM luôn có biên bằng 0|*ID3 dùng information gain|k-NN bắt buộc k = 1|k-NN dựa vào khoảng cách, ID3 dựa vào giảm entropy.
+?5|Đâu là phương pháp học bán giám sát trong bài?|*Self-training|*Co-training|K-means chuẩn không có nhãn|*S3VM|Cả ba dùng dữ liệu có nhãn và chưa nhãn.
+=1|TP = 36, FP = 9, FN = 4. Tính precision dạng thập phân.|0.8|36/(36 + 9) = 0,8.
+=1|TP = 36, FP = 9, FN = 4. Tính recall dạng thập phân.|0.9|36/(36 + 4) = 0,9.
+=1|Với precision = 0,6 và recall = 0,3, F1 bằng bao nhiêu?|0.4|2 × 0,6 × 0,3 / 0,9 = 0,4.
+=3|Cho P(C) = 0,4 và hai xác suất điều kiện của đặc trưng là 0,5 và 0,2. Tính điểm Naïve Bayes chưa chuẩn hóa.|0.04|0,4 × 0,5 × 0,2 = 0,04.
+#Học sâu|Từ perceptron và lan truyền ngược đến CNN, LSTM và Transformer.|7. Deep learning
+Học biểu diễn và mạng nhiều lớp|3–33|Học có giám sát dùng nhãn, không giám sát khai thác cấu trúc, học tăng cường tối ưu phần thưởng. Học sâu dùng nhiều tầng để học biểu diễn, chẳng hạn cạnh → bộ phận → đối tượng trong ảnh.|Perceptron tính z = wᵀx + b rồi đặt ngưỡng. Khi dự đoán sai có thể cập nhật w theo η(y − ŷ)x với nhãn 0/1. Một perceptron tuyến tính không giải được XOR. MLP thêm lớp ẩn phi tuyến.|Lớp kết nối đầy đủ • Với d đầu vào, m neuron và một bias mỗi neuron, số tham số là (d + 1)m.
+Hàm kích hoạt và tối ưu|34–51|Sigmoid = 1/(1 + e⁻ᶻ) cho giá trị trong (0,1), tanh trong (−1,1), ReLU = max(0,z). Nếu chỉ ghép các lớp affine, mạng vẫn biểu diễn một ánh xạ affine.|Lan truyền xuôi tính dự đoán và loss. Lan truyền ngược dùng quy tắc dây chuyền tính gradient. Bộ tối ưu cập nhật tham số. Batch dùng cả tập, SGD có thể dùng từng mẫu, mini-batch dùng nhóm nhỏ.|w mới = w − η∇L • Một epoch đi qua toàn tập học. Nếu giữ lô cuối, số lần cập nhật mỗi epoch là làm tròn lên N/batch size.
+CNN và xử lý ảnh|52–64|Bộ lọc trượt trên vùng cục bộ, dùng chung trọng số để tạo bản đồ đặc trưng. Tầng đầu thường học cạnh, tầng sâu ghép thành hình phức tạp hơn. Max pooling lấy cực đại trong cửa sổ và giảm kích thước không gian.|Với kích thước đầu vào n, bộ lọc k, padding p mỗi phía, bước s và dilation 1, kích thước đầu ra mỗi chiều là ⌊(n + 2p − k)/s⌋ + 1.|Số tham số • F bộ lọc k × k nhận C kênh có F(k²C + 1) tham số khi mỗi bộ lọc có một bias.
+RNN, LSTM và attention|65–81|RNN cập nhật trạng thái từ đầu vào hiện tại và trạng thái trước với trọng số dùng chung theo thời gian. Khi lan truyền qua nhiều bước, gradient có thể tiêu biến hoặc bùng nổ.|LSTM dùng trạng thái ô nhớ, cổng quên điều tiết phần giữ lại, cổng vào chọn thông tin mới và cổng ra điều tiết trạng thái ẩn. Attention tổng hợp các vector giá trị theo trọng số liên quan đến truy vấn.|Ví dụ • Khi dịch một từ, attention cho phép tập trung vào nhiều vị trí của câu nguồn thay vì chỉ dùng trạng thái cuối.
+Transformer và mô hình ngôn ngữ|82–94|Self-attention tạo query, key và value từ cùng chuỗi. Điểm tương đồng query–key sau chuẩn hóa quyết định trọng số của value. Mã hóa vị trí cung cấp thứ tự. Nhiều đầu chú ý học các quan hệ khác nhau.|Embedding tĩnh gán một vector cho một từ. Mô hình ngôn ngữ tạo biểu diễn theo ngữ cảnh, có thể tiền huấn luyện bằng dự đoán token rồi tinh chỉnh cho nhiệm vụ cụ thể. PyTorch và TensorFlow hỗ trợ xây mạng và tự động tính đạo hàm.|Ghi nhớ • Mô hình tự hồi quy dự đoán token tiếp theo từ tiền tố, cần che các vị trí tương lai khi huấn luyện.
+?2|Hàm nào tạo phi tuyến cho MLP?|*ReLU|*Sigmoid|Đồng nhất f(x) = x|*Tanh|Các hàm phi tuyến giúp mạng biểu diễn ranh giới phức tạp.
+?2|Lan truyền ngược có vai trò trực tiếp nào?|Khởi tạo trọng số|*Tính gradient theo quy tắc dây chuyền|Thu thập dữ liệu|Chọn số lớp tối ưu|Bộ tối ưu dùng gradient để cập nhật tham số.
+?3|Đặc điểm nào đúng về CNN chuẩn?|*Dùng chung trọng số theo vị trí|Mỗi vị trí có bộ lọc riêng bắt buộc|*Max pooling lấy cực đại|Pooling luôn tăng chiều rộng|Bộ lọc trượt và pooling khai thác cấu trúc cục bộ.
+?4|Chọn nhận định đúng về dữ liệu chuỗi.|*LSTM có cổng quên|RNN không dùng trạng thái trước|*Attention có thể kết hợp nhiều vị trí|Transformer luôn cần hồi quy kiểu RNN|Attention cho phép truy cập trực tiếp nhiều vị trí.
+=1|Lớp dense có 8 đầu vào, 5 neuron và một bias mỗi neuron. Có bao nhiêu tham số?|45|8 × 5 + 5 = 45.
+=2|Với 103 mẫu, batch size 20 và giữ lô cuối, một epoch có mấy lần cập nhật nếu cập nhật sau mỗi lô?|6|5 lô đủ và 1 lô có 3 mẫu.
+=2|w = 2, gradient = −3, tốc độ học 0,1. Tính w sau một bước gradient descent.|2.3|2 − 0,1 × (−3) = 2,3.
+=3|Ảnh rộng 32, kernel 5, stride 1, padding 0, dilation 1. Đầu ra rộng bao nhiêu?|28|(32 − 5)/1 + 1 = 28.
+#Xử lý ngôn ngữ tự nhiên|Từ tách từ tiếng Việt đến biểu diễn văn bản và trích xuất thông tin.|8. NLP
+Các mức phân tích ngôn ngữ|3–17|Hình thái học xét cấu tạo từ, cú pháp xét quan hệ ngữ pháp, ngữ nghĩa xét ý nghĩa. Phân tích diễn ngôn nối thông tin qua nhiều câu, ngữ dụng xét mục đích trong bối cảnh.|Khó khăn gồm nhập nhằng từ và cấu trúc, biến thể viết, từ mới và tri thức ngầm. Chọn đơn vị xử lý từ âm tiết, từ, cụm, câu đến văn bản tùy bài toán.|Ví dụ • “Đường” trong “đường về nhà” và “đường trong trà” cần ngữ cảnh để phân biệt.
+Tiền xử lý và gán nhãn|18–28|Tách câu cần xử lý dấu chấm trong viết tắt. Tokenizer tách đơn vị đầu vào, chuẩn hóa xử lý cách viết và chính tả. Trong tiếng Việt, khoảng trắng thường ngăn cách âm tiết nên một từ có thể chứa nhiều tiếng.|Tách từ xác định biên từ. POS gán từ loại như danh từ, động từ. Chunking gom cụm nông, phân tích phụ thuộc tìm quan hệ giữa từ trung tâm và từ phụ thuộc.|Ví dụ • “Sinh_viên học khai_phá dữ_liệu” minh họa việc nối các tiếng của một đơn vị từ.
+Phân loại và trích xuất thông tin|29–35|Phân loại văn bản gán nhãn như chủ đề hoặc cảm xúc. NER xác định đoạn văn bản và loại thực thể như người, địa danh, tổ chức. Trích xuất quan hệ xác định liên hệ và hướng giữa các thực thể.|Trích xuất sự kiện nhận diện sự việc, tác nhân, thời gian, địa điểm và vai trò. Cần phân biệt việc nhận ra tên với việc hiểu quan hệ giữa các tên.|Ví dụ • Trong “Lan gia nhập công ty A năm 2024”, Lan là người, công ty A là tổ chức, gia nhập là sự kiện và 2024 là thời gian.
+BoW, TF-IDF và embedding|36–47|Bag-of-words tạo vector theo từ vựng, thường đếm số lần xuất hiện và bỏ thứ tự. TF có thể là số đếm, nhị phân hoặc tần suất chuẩn hóa. DF đếm số tài liệu có từ, mỗi tài liệu chỉ tính một lần.|IDF giảm trọng số từ xuất hiện trong nhiều tài liệu. Có nhiều cách làm trơn và cơ số log. Embedding tĩnh như Word2Vec học vector đặc theo ngữ cảnh huấn luyện, embedding ngữ cảnh thay đổi theo từng lần dùng.|TF-IDF = TF × log(N/DF) • Với TF thô = 3, N = 100, DF = 10 và log₁₀, kết quả là 3.
+Ứng dụng và lựa chọn mô hình|48–66|Tóm tắt trích chọn lấy câu sẵn có, tóm tắt sinh có thể viết lại. Hỏi đáp tìm hoặc sinh câu trả lời, chatbot còn duy trì ngữ cảnh hội thoại. ASR chuyển tiếng nói thành chữ, TTS thực hiện chiều ngược lại.|Có thể dùng luật, đặc trưng thống kê hoặc học biểu diễn. CNN bắt mẫu cục bộ, RNN xử lý chuỗi, GNN khai thác đồ thị, Transformer dùng attention. Từ điển, kho ngữ liệu và dữ liệu gán nhãn tiếng Việt phục vụ huấn luyện và đánh giá.|Chọn tác vụ • Gán một chủ đề cho cả bài là phân loại. Tìm mọi địa danh trong bài là gán nhãn theo đoạn.
+?3|Đâu là nhiệm vụ của NER?|*Tìm đoạn chứa tên người|Dịch cả câu|*Gán loại tổ chức cho tên công ty|Tổng hợp giọng nói|NER xác định biên và loại thực thể.
+?2|Chọn phát biểu đúng về tiếng Việt.|*Một từ có thể gồm nhiều tiếng|Mỗi dấu cách luôn là ranh giới từ|*Gán POS xác định từ loại|Tách câu và tách từ là một|Phải phân biệt âm tiết, từ và câu.
+?4|Biểu diễn nào thường bỏ qua thứ tự từ khi chỉ dùng unigram?|*BoW đếm từ|*TF-IDF theo từ|RNN đọc tuần tự|Transformer có thông tin vị trí|Hai vector túi từ giống nhau nếu chỉ hoán vị các từ.
+?5|Kỹ thuật nào chuyển âm thanh lời nói sang văn bản?|TTS|*ASR|POS|NER|ASR nhận dạng tiếng nói, TTS tổng hợp tiếng nói.
+=4|Từ xuất hiện 7 lần trong tài liệu A và 2 lần trong B, không có ở tài liệu khác. DF bằng bao nhiêu?|2|Chỉ có hai tài liệu chứa từ.
+=4|N = 1000, DF = 10. IDF dùng log cơ số 10 không làm trơn bằng bao nhiêu?|2|log₁₀(1000/10) = 2.
+=4|TF thô = 4, N = 16, DF = 4. Tính TF-IDF với log cơ số 2 không làm trơn.|8|4 × log₂(16/4) = 8.
+=4|BoW dùng từ vựng cố định gồm 500 từ, không có cột phụ. Vector của tài liệu 20 từ có bao nhiêu chiều?|500|Mỗi mục trong từ vựng ứng với một chiều.
+#Hệ gợi ý|Khai thác hành vi người dùng để dự đoán sở thích và xếp hạng Top-K.|9. Recommendation system
+Người dùng, sản phẩm và hành vi|3–20|Hệ gợi ý lọc danh mục lớn để đưa ra mục phù hợp với người dùng. Phản hồi tường minh gồm điểm sao hoặc thích, phản hồi ngầm gồm lượt xem, nhấp và mua. Chưa tương tác có thể đơn giản là chưa được tiếp xúc.|Ma trận người dùng–sản phẩm thường thưa. Gợi ý phổ biến dễ tập trung vào số ít mục nổi bật. Phần đuôi dài gồm nhiều mục ít tương tác có thể phù hợp với sở thích riêng.|Ví dụ • Hai người cùng xem một phim có thể vì lý do khác nhau. Lượt xem là tín hiệu gián tiếp về sở thích.
+Các hướng tiếp cận|22–33|Dựa trên nội dung so đặc trưng mục với hồ sơ sở thích. Lọc cộng tác khai thác tương tác của người tương tự hoặc mục có mẫu tiêu thụ gần nhau. Khởi đầu lạnh xảy ra khi người hay mục mới có ít tương tác.|Gợi ý dựa trên tri thức dùng yêu cầu và ràng buộc như ngân sách. Hệ lai kết hợp nhiều nguồn. Giải thích tốt nêu lý do cụ thể như cùng tác giả với sách đã đọc.|Phân biệt • So thể loại phim là dựa trên nội dung. So hai cột đánh giá phim là lọc cộng tác theo mục.
+Dự đoán điểm và xếp hạng|35–43|Dự đoán rating ước lượng điểm người dùng sẽ cho một mục. Top-K lấy K mục có điểm cao nhất sau khi lọc các ứng viên không hợp lệ. Phân rã ma trận học vector ẩn pᵤ và qᵢ, có thể thêm độ lệch người dùng và sản phẩm.|Với phản hồi ngầm, BPR học theo bộ ba (u,i,j) để mục có tương tác i được xếp trên mục chưa quan sát j. Mục tiêu tăng log sigmoid của hiệu điểm, có điều chuẩn.|Mô hình cơ bản • r̂ᵤᵢ = pᵤᵀqᵢ. Nếu p = (1, 2) và q = (3, 0) thì điểm là 3.
+Liên hệ giữa các mục|44–49|Liên hệ đồng xuất hiện dùng các cặp mua cùng hoặc luật kết hợp để đề xuất mục đi kèm. Confidence đo tần suất có điều kiện, lift giúp kiểm tra ảnh hưởng của mức phổ biến nền.|Liên hệ tuần tự xét mục nào thường xuất hiện tiếp sau lịch sử đã biết. Đổi thứ tự có thể làm thay đổi kết quả dự đoán.|Ví dụ • Mua máy ảnh và thẻ nhớ trong một đơn là đồng xuất hiện. Mua máy ảnh rồi tuần sau mua chân máy là một chuỗi.
+Đánh giá hệ gợi ý|50–61|Đánh giá ngoại tuyến giữ lại tương tác để kiểm tra, ưu tiên chia theo thời gian khi dự đoán tương lai. Thử nghiệm trực tuyến đo tác động thực tế. Cornac hỗ trợ thực nghiệm các mô hình gợi ý.|MAE là trung bình sai số tuyệt đối, RMSE là căn trung bình bình phương sai số nên nhạy lỗi lớn. Precision@K = số mục đúng trong K đề xuất / K. Recall@K chia số mục đúng đó cho tổng mục liên quan.|MRR • Trung bình nghịch đảo hạng mục đúng đầu tiên, nhận 0 nếu không tìm thấy. nDCG@K = DCG@K / DCG lý tưởng, ưu tiên mục liên quan ở đầu danh sách.
+?1|Đâu là phản hồi ngầm?|*Lượt nhấp|Điểm 5 sao do người dùng nhập|*Thời gian xem|*Lịch sử mua|Hành vi được dùng để suy ra mức quan tâm.
+?2|Cách nào thuộc lọc cộng tác?|*Dựa vào người có lịch sử đánh giá giống nhau|Chỉ so màu sắc sản phẩm|*Dùng ma trận tương tác để học nhân tố ẩn|Chỉ dùng ràng buộc ngân sách|Lọc cộng tác khai thác tín hiệu từ nhiều người dùng.
+?3|Mục tiêu trực tiếp của BPR là gì?|Giảm số từ trong mô tả|*Xếp mục quan sát cao hơn mục chưa quan sát được lấy mẫu|Dự báo chính xác số sao bằng MAE|Gom cụm địa lý|BPR tối ưu thứ tự tương đối giữa hai mục.
+?5|Độ đo nào nhạy với vị trí trong danh sách Top-K?|*MRR|*nDCG@K|Precision@K|Recall@K|Hoán vị trong cùng Top-K có thể đổi MRR và nDCG.
+=5|Top 10 có 4 mục liên quan trên tổng 8 mục liên quan. Tính Precision@10 dạng thập phân.|0.4|4/10 = 0,4.
+=5|Top 10 có 4 mục liên quan trên tổng 8 mục liên quan. Tính Recall@10 dạng thập phân.|0.5|4/8 = 0,5.
+=5|Hai truy vấn có mục đúng đầu tiên ở hạng 2 và 4. Tính MRR.|0.375|(1/2 + 1/4)/2 = 0,375.
+=5|Hai sai số dự đoán là −1 và 3. Tính MAE.|2|(∣−1∣ + ∣3∣)/2 = 2.
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172e37;background:#f6f8f9;font:15px/1.6 "Segoe UI",Arial,sans-serif;--t:#08786c;--line:#dfe6e8;--mut:#61737d}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:none;border:0;font-weight:600;display:inline-flex;gap:8px;align-items:center;justify-content:center;padding:9px 13px;border-radius:9px;transition:background .16s}button:hover,summary:hover{background:#eef6f5}button:disabled{cursor:default;opacity:.5}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #de9c35;outline-offset:2px}svg.i{width:19px;height:19px;flex:none;vertical-align:middle}header{background:white;border-bottom:1px solid var(--line)}.bar,main{max-width:1296px;margin:auto;padding:0 40px;display:flex;align-items:center}.bar{height:78px;justify-content:space-between}.logo{display:flex;gap:12px;align-items:center;font-weight:750;font-size:19px;line-height:1.35;letter-spacing:-.5px}.logo small{display:block;font-size:12px;letter-spacing:.15px;color:var(--mut);font-weight:500}.brand{background:var(--t);display:grid;place-items:center;border-radius:12px;width:42px;height:42px;color:white}.brand svg.i{width:28px;height:28px}nav{display:flex;gap:10px;height:100%;margin-right:60px}nav button{position:relative;border-radius:0;padding:0 17px;color:#566773}nav .on{color:var(--t)}nav .on:after{content:"";position:absolute;bottom:-1px;width:100%;height:3px;background:var(--t);border-radius:4px}main{align-items:start;gap:32px;padding-top:32px;padding-bottom:64px}aside{width:292px;flex:none;position:sticky;top:16px}.panel,details{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 4px #15393f03}.chapters{padding:19px 12px 14px}.row,summary,.actions{display:flex;align-items:center;gap:12px}.spread,summary,.actions{justify-content:space-between}.chapters>.row{margin:0 10px 15px;font-weight:700;font-size:17px}.pill,.num{display:inline-grid;place-items:center;font-size:13px;background:#f0f4f5;color:var(--mut);padding:2px 9px;border-radius:7px;font-weight:600}.chapters button{width:100%;justify-content:start;gap:12px;text-align:left;font-weight:500;font-size:14.5px;padding:10px;margin:1px 0;color:#394e59}.num{width:29px;height:29px;padding:0;flex:none}.chapters button.on{background:#e1f5ef;color:#086f62;font-weight:700}.on .num{background:var(--t);color:white}.chapters button svg{margin-left:auto;color:var(--t);width:16px}.progress{margin:10px 10px 0;border-top:1px solid var(--line);padding:17px 1px 6px;font-size:14px}.track{height:7px;border-radius:8px;background:#edf1f2;margin:10px 0 3px;overflow:hidden}.track div{height:100%;background:#159985}.green,.link{color:var(--t)}.link{font-size:14px;padding:6px}.mut,small{color:var(--mut)}.outline,select,input[type=text]{background:white;border:1px solid #d6e0e2;border-radius:9px;padding:9px 14px}.outline{font-size:14px}.primary{background:var(--t);color:white;padding:11px 18px}.primary:hover{background:#086358}.save.on,.saved{color:var(--t);background:#e3f6f0}.content{flex:1;min-width:0}.hero{position:relative;isolation:isolate;background:linear-gradient(112deg,#dff5ef,#ddf3ee 60%,#c4eee5);border:1px solid #c6e9df;border-radius:19px;padding:30px 32px;overflow:hidden}.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(#4aa89655 1px,transparent 1.3px) 0 0/17px 17px;mask-image:linear-gradient(90deg,transparent 45%,black);z-index:-2}.hero>svg{position:absolute;right:1%;top:3%;height:94%;width:34%;z-index:-1}.hero>div{width:68%}.eyebrow{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:750;color:#076f63}.hero .eyebrow{display:flex;align-items:center;gap:10px}.hero .eyebrow:before{content:"";width:24px;height:2px;background:#138d79}h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,2.55vw,37px);line-height:1.23;letter-spacing:-1.15px;margin:10px 0;color:#103f3d}.hero p{color:#416361;line-height:1.55;font-size:15.5px;max-width:470px}.meta{margin-top:21px;display:flex;align-items:center;gap:18px;color:#24635a;font-size:14px;font-weight:600}.meta span{display:flex;align-items:center;gap:7px}.meta span+span{border-left:1px solid #a6cfc5;padding-left:18px}.section{margin:25px 0 14px}h2{font-size:21px;letter-spacing:-.5px}details{margin-bottom:12px;overflow:hidden;border-radius:13px}summary{list-style:none;cursor:pointer;font-weight:650;font-size:17px;padding:17px 22px;line-height:1.4}summary::-webkit-details-marker{display:none}summary .num{color:var(--t);background:#e7f6f2;font-size:14px}summary svg{color:var(--mut)}details[open] summary svg{transform:rotate(180deg)}.body{padding:0 24px 19px;color:#374c57;font-size:16px;line-height:1.72}.body p+p{margin-top:10px}.note{padding:13px 16px;background:#f0f9f6;border-left:3px solid #27a58e;border-radius:0 9px 9px 0;margin-top:16px;color:#234e49;font-size:15px}.source{font-size:13px;color:var(--mut);margin-top:13px;overflow-wrap:anywhere}.actions{margin-top:21px;flex-wrap:wrap}.mobile{display:none}.box{padding:26px;margin-top:18px}.box h2{margin-bottom:12px}.box h3{font-size:19px;margin:12px 0 18px;line-height:1.5}.choice{border:1px solid var(--line);border-radius:10px;display:flex;padding:13px;gap:12px;align-items:center;margin:10px 0;cursor:pointer}.choice:has(:checked),.good{background:#ecf9f4;border-color:#47aa92}.choice.bad,.bad{background:#fff1ed;border-color:#e19686;color:#94391e}input[type=checkbox]{accent-color:var(--t);width:18px;height:18px;flex:none}.numbers{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0}.numbers button{width:36px;height:36px;background:#edf2f3}.numbers .answered{background:#c9efe5;color:#08594c}.numbers .current{background:var(--t);color:white}.box input[type=text]{width:min(100%,330px)}.box select{max-width:100%}.box label:has(select){display:grid;gap:5px;margin:15px 0}.box p{margin:8px 0}.box .note{overflow-wrap:anywhere}.box .row{flex-wrap:wrap}.box .save{margin-left:auto}.box .actions{border-top:1px solid var(--line);padding-top:18px}.center{max-width:860px;margin:0 auto;width:100%}.alert{color:#a83c24}.box:first-child{margin-top:0}dialog{border:1px solid var(--line);border-radius:16px;width:min(410px,94%);color:inherit}dialog::backdrop{background:#122e3970}
+@media(max-width:1060px){.bar,main{padding-left:22px;padding-right:22px}main{gap:20px}aside{width:262px}.chapters button{gap:8px;font-size:14px;padding:9px 7px}nav{margin:0;gap:0}.hero{padding:24px}}
+@media(max-width:850px){.bar{height:auto;flex-wrap:wrap;padding-top:14px;gap:9px}nav{order:3;width:100%;height:46px}nav button{flex:1;font-size:14px;padding:0 5px;gap:6px}main{display:block;padding-top:16px}aside{width:100%;position:static;margin-bottom:14px}.mobile{display:flex;justify-content:space-between;width:100%}.chapters{display:none;margin-top:8px}.show{display:block}.logo{font-size:17px}.brand{width:37px;height:37px}.bar .outline{padding:7px 10px}.box{padding:18px}}
+@media(max-width:560px){.bar,main{padding-left:14px;padding-right:14px}.hero{padding:19px}.hero>div{width:100%}.hero h1{max-width:73%;font-size:25px}.hero>svg{width:31%;height:112px;top:4px;right:0}.hero p,.body{font-size:15px}.hero p{margin-top:17px}.meta{margin-top:14px;font-size:13px}.section{margin:19px 0 10px}h2{font-size:18px}summary{font-size:16px;padding:14px;gap:5px}.body{padding:0 15px 15px}.note{font-size:14px}.link{font-size:13px}.actions{gap:8px}.actions button{font-size:14px;padding:10px}.bar .outline{font-size:13px}.logo{gap:8px}.bar nav button{font-size:13px}nav svg.i{width:16px}.box .actions button{flex:auto}.box h3{font-size:17px}.box{padding:15px}.row{gap:9px}}
+#backToQuestion{scroll-margin-top:18px;margin-bottom:12px}
+#backToQuestion+details{border-color:var(--t);box-shadow:0 0 0 2px #08786c12}
+.topic-links{display:grid;justify-items:start;margin-top:10px;gap:4px}
+.topic-links button{text-align:left;line-height:1.5}
+.shorts-wrap{max-width:1060px;margin:0 auto;width:100%}
+.shorts-grid{display:grid;grid-template-columns:minmax(290px,400px) minmax(0,1fr);gap:26px;align-items:start;margin-top:20px}
+.reel-card{background:#0b2427;border-radius:24px;padding:14px;box-shadow:0 18px 44px #0920242e;border:1px solid #164044;color:#eafaf6}
+.reel-stage{position:relative;aspect-ratio:9/16;width:100%;border-radius:16px;overflow:hidden;background:#07161a}
+.reel-stage video{width:100%;height:100%;display:block;object-fit:contain;background:#07161a}
+.reel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 4px 8px}
+.reel-head b{font-size:16px;line-height:1.35;color:#fff}
+.reel-badge{font-size:12px;font-weight:800;letter-spacing:.6px;padding:4px 10px;border-radius:99px;background:#14b89a;color:#052624;flex:none}
+.reel-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.reel-controls button{flex:1;min-width:110px;font-size:13.5px;padding:9px 10px;border-radius:10px}
+.reel-controls .ghost{background:#123438;color:#d6f5ee;border:1px solid #24575c}
+.reel-controls .ghost:hover{background:#18454a}
+.reel-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.reel-actions .outline{background:#eaf7f4;border-color:#a6d7cd;color:#086358;font-size:13px;padding:7px 11px}
+.reel-actions .outline:hover{background:#d4f0e8}
+.reel-auto{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:#b8e5dc;cursor:pointer;margin-left:auto}
+.reel-auto input{accent-color:#14b89a;width:16px;height:16px}
+.reel-playlist{padding:18px 14px}
+.reel-playlist>.row{margin:0 6px 12px}
+.reel-list{display:grid;gap:8px;max-height:660px;overflow-y:auto;padding-right:4px}
+.reel-item{width:100%;display:flex;gap:12px;align-items:center;text-align:left;padding:8px 10px;border-radius:13px;border:1px solid transparent;background:#f7fafb;font-weight:500;justify-content:start}
+.reel-item:hover{background:#ebf6f3}
+.reel-item.on{background:#e1f5ef;border-color:#47aa92;color:#086358}
+.reel-item img{width:46px;height:82px;object-fit:cover;border-radius:8px;flex:none;background:#0a2024}
+.reel-info{flex:1;min-width:0;display:grid;gap:2px}
+.reel-info strong{font-size:14.5px;line-height:1.3;color:inherit;overflow-wrap:anywhere}
+.reel-info span{font-size:12.5px;color:var(--mut)}
+.reel-item.on .reel-info span{color:#156e62}
+.reel-done{color:var(--t);flex:none}
+@media(max-width:1060px){nav{margin:0;gap:0}nav button{padding:0 11px;font-size:14px}}
+@media(max-width:850px){.shorts-grid{grid-template-columns:1fr;gap:18px}.reel-card{max-width:410px;margin:0 auto;width:100%}.reel-list{max-height:none}}
+@media(max-width:560px){.bar nav button{font-size:12px;padding:0 3px;gap:4px}.reel-controls button{min-width:95px;font-size:13px}}
+.site-note{max-width:1296px;margin:0 auto;padding:0 40px 32px;text-align:center;font-size:12.5px;color:var(--mut)}
+@media(max-width:1060px){.site-note{padding:0 22px 26px}}
+@media(max-width:560px){.site-note{padding:0 14px 22px;font-size:12px}}
+</style>
+<script>
+const $=s=>document.querySelector(s),icons={brand:'M2 7l10-5 10 5-10 5z M2 12l10 5 10-5M2 17l10 5 10-5',book:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',play:'M8 5v14l11-7z',pen:'M14 5l5 5M3 21l5-1L21 7q1-1 0-2l-2-2q-1-1-2 0L4 16z',test:'M9 5H5v17h14V5h-4M9 3h6v4H9zM9 12h6m-6 5h4',save:'M6 3h12v18l-6-4-6 4z',down:'M6 9l6 6 6-6',right:'M9 6l6 6-6 6',ok:'M4 12l5 5L20 6',list:'M9 6h12M9 12h12M9 18h12M3 6h1m-1 6h1m-1 6h1',all:'M7 9l5-5 5 5M7 15l5 5 5-5',arrow:'M3 12h18m-7-7 7 7-7 7',prev:'M18 15l-6-6-6 6',next:'M6 9l6 6 6-6'}
+const ic=k=>'<svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[k]+'"/></svg>'
+const art=`<svg aria-hidden="true" viewBox="0 0 310 222" fill="none" stroke="#115751" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="160" cy="182" rx="113" ry="20" fill="#98d7c9" opacity=".55" stroke="none"/>
+<path d="M23 138V79l39-22 40 21M198 51l50-27 33 18v69l-44 26" stroke="#58ad9e" stroke-dasharray="4 6"/>
+<g fill="#fff"><circle cx="23" cy="138" r="5"/><circle cx="281" cy="111" r="5"/><circle cx="248" cy="24" r="5"/></g>
+<g transform="translate(157 58) rotate(7)"><rect width="106" height="84" rx="9" fill="#63bcac"/><rect x="-5" y="-5" width="106" height="84" rx="9" fill="#f6fff9"/><path d="M10 12h27" stroke="#6ab6a6"/><path d="M14 60l24-24 19 8 26-30" stroke="#148b7e" stroke-width="4"/><g fill="#ffbd58"><circle cx="38" cy="36" r="5"/><circle cx="57" cy="44" r="5"/><circle cx="83" cy="14" r="5"/></g></g>
+<g transform="translate(110 61)">
+${[76,38,0].map((y,i)=>`<g transform="translate(0 ${y})"><path d="M-57 0v31a57 19 0 0 0 114 0V0" fill="${['#309e90','#57c6b0','#79dcca'][i]}"/><path d="M-44 11v26" stroke="#b8f7e7" stroke-width="6"/><ellipse rx="57" ry="19" fill="#b2f1df"/><path d="M-26 32l12 2" stroke="#135f54" stroke-width="4"/></g>`).join('')}
+<ellipse rx="34" ry="10" stroke="#69bfab"/><ellipse rx="13" ry="4" fill="#67c5af" stroke="none"/></g>
+<path d="M213 158l40 33" stroke-width="19"/><path d="M213 158l40 33" stroke="#ffb84f" stroke-width="14"/><path d="M233 170l11 9" stroke="#ffdc91" stroke-width="4"/>
+<circle cx="181" cy="133" r="48" fill="#128477"/><circle cx="178" cy="130" r="47" fill="#fdcd73"/><circle cx="178" cy="130" r="39" fill="#edfff9"/>
+<path d="M155 147h46" stroke="#73b7a6"/><path d="M158 146v-18h9v18m7 0v-34h9v34m7 0v-25h9v25" fill="#4abcaa"/><path d="M151 119q4-11 15-15" stroke="white" stroke-width="5"/>
+<path d="M39 22v19m-9-10h18M269 142v16m-8-8h16M186 17v11m-5-6h10" stroke="#168a79" stroke-width="3"/><circle cx="69" cy="25" r="4" fill="#ffbe57"/></svg>`
+let lessons=[],qs=[],l
+for(const line of $('#course').textContent.trim().split(/\r?\n/)){
+ let kind=line[0],a=line.slice('#?='.includes(kind)?1:0).split('|')
+ if(kind=='#'){l={title:a[0],desc:a[1],file:a[2],parts:[],qs:[],id:lessons.length};lessons.push(l)}
+ else if(kind=='?'||kind=='='){let topics=a.shift().split(',').map(n=>Number(n)-1),title=a.shift(),why=a.pop(),q={topics,id:qs.length,l:l.id,title,why,num:kind=='=',opts:a.map(x=>x.replace(/^\*/,'')),ans:kind=='='?+a[0]:a.flatMap((x,i)=>x.startsWith('*')?[i]:[])};qs.push(q);l.qs.push(q)}
+ else l.parts.push(a)
+}
+const SHORTS=[
+ {id:'01-gioi-thieu-kpdl',l:0,t:'Truy vấn vs Khai phá & CRISP-DM',d:45.2,v:'Adam bựa',s:'1.KPDL - Gioi thieu.pdf'},
+ {id:'02-hieu-du-lieu',l:1,t:'4 thang đo & Boxplot 1,5×IQR',d:36.3,v:'Trúc Ly',s:'2. Hieu du lieu.pdf'},
+ {id:'03-tien-xu-ly-du-lieu',l:2,t:'Min–Max, Z-score & Trực giác PCA',d:32.5,v:'Hải Đăng',s:'3. Tien xu ly du lieu.pdf'},
+ {id:'04-luat-ket-hop',l:3,t:'Support, Confidence, Lift & Apriori',d:36.8,v:'Adam bựa',s:'4. Luat ket hop.pdf'},
+ {id:'05-phan-cum',l:4,t:'K-means vs DBSCAN & Silhouette',d:26.8,v:'Trúc Ly',s:'5. Phan cum.pdf'},
+ {id:'06-cay-quyet-dinh',l:5,t:'Gini, Entropy & Gain Ratio',d:30.7,v:'Hải Đăng',s:'6. Phan lop - Doc them.pdf'},
+ {id:'07-phan-lop',l:6,t:'Precision/Recall, Bayes & SVM',d:38.7,v:'Adam bựa',s:'7. Phan lop.pdf'},
+ {id:'08-hoc-sau',l:7,t:'ReLU, CNN & Transformer',d:36.3,v:'Trúc Ly',s:'7. Deep learning.pdf'},
+ {id:'09-nlp',l:8,t:'Tách từ tiếng Việt, NER & TF-IDF',d:29.6,v:'Hải Đăng',s:'8. NLP.pdf'},
+ {id:'10-he-goi-y',l:9,t:'Lọc cộng tác, BPR & MRR/nDCG',d:34.8,v:'Adam bựa',s:'9. Recommendation system.pdf'}
+]
+const fmtDur=s=>Math.round(s)+'s'
+const key='kpdl-review-v1',pad=n=>String(n).padStart(2,'0')
+let state={read:[],saved:[],wrong:[],watched:[],id:0,sid:0,autoplay:true},tab=0,run=null
+try{Object.assign(state,JSON.parse(localStorage.getItem(key)))}catch{}
+if(!Array.isArray(state.watched))state.watched=[]
+if(typeof state.sid!=='number')state.sid=0
+if(typeof state.autoplay!=='boolean')state.autoplay=true
+function persist(){try{localStorage.setItem(key,JSON.stringify(state))}catch{}}
+function shell(content,side=false){
+ $('#app').innerHTML=`<header><div class="bar"><div class="logo"><span class="brand">${ic('brand')}</span><div>Khai phá dữ liệu<small>Ôn thi cuối kỳ</small></div></div><nav>${[[0,'Lý thuyết','book'],[4,'Video ngắn','play'],[1,'Luyện tập','pen'],[2,'Thi thử','test']].map(([idx,s,ico])=>`<button class="${tab===idx?'on':''}" onclick="go(${idx})">${ic(ico)}${s}</button>`).join('')}</nav><button class="outline save ${tab===3?'on':''}" onclick="go(3)">${ic('save')} Đã lưu <span id="count">${state.saved.length}</span></button></div></header><main>${side?sidebar():''}<section class="${side?'content':tab===4?'shorts-wrap':'center'}">${content}</section></main><footer class="site-note">Bản tổng hợp ôn tập cá nhân — không phải tài liệu hay cấu trúc đề thi chính thức của môn học.</footer>`
+}
+function sidebar(){return `<aside><button class="outline mobile" onclick="$('.chapters').classList.toggle('show')">${ic('list')} Danh sách bài học · ${pad(state.id+1)}/10 ${ic('down')}</button><div class="panel chapters"><div class="row spread">Danh sách bài học <span class="pill">10 bài</span></div>${lessons.map((m,i)=>`<button class="${state.id===i?'on':''}" onclick="lesson(${i})"><span class="num">${pad(i+1)}</span>${i===0?'Giới thiệu KPDL':m.title}${state.read.includes(i)?ic('ok'):state.id===i?ic('right'):''}</button>`).join('')}<div class="progress"><div class="row spread"><b>Tiến độ đọc</b><b class="green">${state.read.length}/10</b></div><div class="track"><div style="width:${state.read.length*10}%"></div></div></div></div></aside>`}
+function hero(label,title,desc,meta=''){return `<div class="hero">${art}<div><div class="eyebrow">${label}</div><h1>${title}</h1><p>${desc}</p>${meta}</div></div>`}
+function lesson(i){state.id=i;persist();go(0)}
+function toggle(arr,id){let n=arr.indexOf(id);if(n<0)arr.push(id);else arr.splice(n,1);persist()}
+function done(){toggle(state.read,state.id);$('aside').outerHTML=sidebar();$('#done').innerHTML=doneText()}
+function doneText(){return ic('ok')+(state.read.includes(state.id)?'Đã đọc xong':'Đánh dấu đã đọc')}
+function expandAll(){let open=!!$('details:not([open])');document.querySelectorAll('details').forEach(d=>d.open=open);expandLabel()}
+function expandLabel(){if($('#expand'))$('#expand').innerHTML=ic('all')+($('details:not([open])')?'Mở tất cả':'Thu gọn')}
+function reviewTopic(id,topic){
+ const q=qs[id]
+ state.id=q.l
+ persist()
+ tab=0
+ theory(topic,q)
+ const back=$('#backToQuestion')
+ back.focus({preventScroll:true})
+ back.scrollIntoView({block:'start'})
+}
+function returnToQuiz(id,topic){
+ go(run.exam?2:1)
+ const link=$('#review-'+id+'-'+topic)
+ link.focus({preventScroll:true})
+ link.closest('.box').scrollIntoView({block:'center'})
+}
+function theory(topic=0,origin=null){
+ const back=origin?'<button class="outline green" id="backToQuestion" onclick="returnToQuiz('+origin.id+','+topic+')">← Quay lại câu '+(run.a.indexOf(origin)+1)+' · '+(run.finished?'Kết quả':'Luyện tập')+'</button>':''
+ let m=lessons[state.id]
+ shell(hero('Bài '+pad(m.id+1),m.title,m.desc,`<div class="meta"><span>${ic('book')}${m.parts.length} chủ đề</span><span>${ic('pen')}${m.qs.length} câu luyện tập</span><span>${ic('play')}1 Short (${fmtDur(SHORTS[m.id].d)})</span></div>`)+`
+ <div class="row spread section"><h2>Nội dung ôn tập</h2><button class="link" id="expand" onclick="expandAll()"></button></div>
+ ${m.parts.map(([t,pg,p,b,n],i)=>`${i===topic?back:''}<details ${i===topic?'open':''} ontoggle="expandLabel()"><summary><span class="row"><span class="num">${i+1}</span>${t}</span>${ic('down')}</summary><div class="body"><p>${p}</p><p>${b}</p><div class="note">${n.includes(' • ')?'<b>'+n.replace(' • ','</b> · '):n}</div><div class="source">${m.file}.pdf · Trang ${pg}</div></div></details>`).join('')}
+ <div class="actions"><button class="outline" id="done" onclick="done()">${doneText()}</button><button class="outline green" onclick="openShort(${m.id})">${ic('play')}Xem video ngắn (${fmtDur(SHORTS[m.id].d)})</button><button class="primary" onclick="start(lessons[state.id].qs)">Luyện tập bài này ${ic('arrow')}</button></div>
+ <div class="actions">${m.id?'<button class="link" onclick="lesson(state.id-1)">← Bài trước</button>':'<span></span>'}${m.id<9?'<button class="link" onclick="lesson(state.id+1)">Bài tiếp theo →</button>':''}</div>`,true)
+ expandLabel()
+}
+function openShort(i,play=false){state.sid=Math.max(0,Math.min(SHORTS.length-1,i));persist();tab=4;shorts(play)}
+function stepShort(d){openShort((state.sid+d+SHORTS.length)%SHORTS.length,true)}
+function markWatched(i){if(!state.watched.includes(i)){state.watched.push(i);persist();const c=$('#watchCount'),h=$('#watchHero');if(c)c.textContent=state.watched.length+'/10 đã xem';if(h)h.innerHTML=ic('ok')+state.watched.length+'/10 đã xem';const it=document.querySelectorAll('.reel-item')[i];if(it&&!it.querySelector('.reel-done'))it.insertAdjacentHTML('beforeend',`<span class="reel-done" aria-label="Đã xem">${ic('ok')}</span>`)}}
+function shortEnded(i){
+ markWatched(i)
+ if(state.autoplay&&i<SHORTS.length-1)return openShort(i+1,true)
+ shorts(false)
+}
+function shorts(play=false){
+ const cur=SHORTS[state.sid]||SHORTS[0]
+ shell(hero('Video ngắn 9:16','Học nhanh kiểu Shorts','10 video ngắn minh họa trực quan, thuyết minh tiếng Việt và phụ đề đồng bộ — giúp nắm ý chính trước khi đọc sâu lý thuyết.',`<div class="meta"><span>${ic('play')}10 video dọc</span><span id="watchHero">${ic('ok')}${state.watched.length}/10 đã xem</span></div>`)+`
+ <div class="shorts-grid">
+  <div class="reel-card">
+   <div class="reel-stage"><video id="shortVideo" controls playsinline preload="metadata" poster="videos/posters/${cur.id}.jpg" src="videos/${cur.id}.mp4" onended="shortEnded(${cur.l})" onplay="markWatched(${cur.l})"></video></div>
+   <div class="reel-head"><b>${cur.t}</b><span class="reel-badge">BÀI ${pad(cur.l+1)}</span></div>
+   <div class="reel-controls">
+    <button class="ghost" onclick="stepShort(-1)">${ic('prev')}Trước</button>
+    <button class="ghost" onclick="stepShort(1)">Tiếp${ic('next')}</button>
+   </div>
+   <div class="reel-actions">
+    <button class="outline" onclick="lesson(${cur.l})">${ic('book')}Lý thuyết</button>
+    <button class="outline" onclick="start(lessons[${cur.l}].qs)">${ic('pen')}Luyện tập</button>
+    <label class="reel-auto"><input type="checkbox" ${state.autoplay?'checked':''} onchange="state.autoplay=this.checked;persist()">Tự chuyển</label>
+   </div>
+  </div>
+  <div class="panel reel-playlist">
+   <div class="row spread"><b>Danh sách Shorts</b><span class="pill" id="watchCount">${state.watched.length}/10 đã xem</span></div>
+   <div class="reel-list">${SHORTS.map((v,i)=>`<button class="reel-item ${i===state.sid?'on':''}" onclick="openShort(${i},true)"><img src="videos/posters/${v.id}.jpg" alt="Bài ${pad(i+1)}" loading="lazy"><span class="reel-info"><strong>${pad(i+1)} · ${v.t}</strong><span>${lessons[v.l].title} · ${fmtDur(v.d)} · ${v.v}</span></span>${state.watched.includes(i)?`<span class="reel-done" aria-label="Đã xem">${ic('ok')}</span>`:''}</button>`).join('')}</div>
+  </div>
+ </div>`)
+ if(play){const v=$('#shortVideo');v&&v.play().catch(()=>{})}
+}
+document.addEventListener('keydown',e=>{
+ if(tab!==4)return
+ const tag=(e.target&&e.target.tagName)||''
+ if(['INPUT','SELECT','TEXTAREA','VIDEO'].includes(tag))return
+ if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault();stepShort(1)}
+ if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault();stepShort(-1)}
+})
+function go(t){tab=t;scrollTo(0,0);if(!t)return theory();if(t===4)return shorts();if(t===3)return library();if(run&&run.exam===(t===2))return run.finished?result():question();setup()}
+const shuffle=a=>{let b=a.slice();for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function setup(){
+ let exam=tab===2
+ shell(hero(exam?'Thi thử':'Luyện tập',exam?'Đề tổng hợp':'Luyện theo bài',exam?'20 câu từ đủ 10 bài. Xem điểm và lời giải sau khi nộp bài.':'Chọn phạm vi ôn tập. Kiểm tra từng câu để xem lời giải ngay.')+`<div class="panel box"><h2>${exam?'Cách làm bài':'Tùy chọn luyện tập'}</h2>${exam?`<p>Mỗi bài có 1 câu chọn đáp án và 1 câu điền số, lấy ngẫu nhiên. Mỗi câu đúng được 0,5 điểm. Không giới hạn thời gian.</p>`:`
+ <label>Phạm vi<select id="scope" onchange="pool()"><option value="all">Tất cả bài học</option>${lessons.map(m=>`<option value="${m.id}" ${m.id===state.id?'selected':''}>${pad(m.id+1)} · ${m.title}</option>`).join('')}<option value="wrong">Câu sai và bỏ trống (${state.wrong.length})</option><option value="saved">Đã lưu (${state.saved.length})</option></select></label><label>Dạng câu hỏi<select id="type" onchange="pool()"><option value="all">Cả hai dạng</option><option value="multi">Chọn đáp án đúng</option><option value="num">Điền số</option></select></label>`}
+ <p class="mut">Câu chọn đáp án có thể có một hoặc nhiều đáp án đúng. Chọn đủ và chính xác để được điểm. Với câu điền số, bạn có thể dùng dấu phẩy hoặc dấu chấm thập phân.</p>
+ <div class="actions"><b id="size">${exam?'20 câu · Thang điểm 10':''}</b><button class="primary" id="begin" onclick="${exam?'mock()':'start(shuffle(pool()))'}">Bắt đầu ${exam?'thi thử':'luyện tập'} ${ic('arrow')}</button></div></div>`)
+ if(!exam)pool()
+}
+function pool(){let s=$('#scope').value,t=$('#type').value,a=qs.filter(q=>(s==='all'||q.l===+s||state[s]?.includes(q.id))&&(t==='all'||q.num===(t==='num')));$('#size').textContent=a.length?a.length+' câu hỏi':'Chưa có câu phù hợp';$('#begin').disabled=!a.length;return a}
+function mock(){start(shuffle(lessons.flatMap(m=>[true,false].map(n=>shuffle(m.qs.filter(q=>q.num===n))[0]))),true)}
+function confirmAction(msg,fn){let d=document.createElement('dialog');d.innerHTML=`<p>${msg}</p><div class="actions"><button class="outline">Quay lại</button><button class="primary">Xác nhận</button></div>`;document.body.append(d);d.onclose=()=>d.remove();d.querySelector('button').onclick=()=>d.close();d.querySelector('.primary').onclick=()=>{d.close();fn()};d.showModal()}
+function start(a,exam=false){
+ if(run&&!run.finished)return confirmAction('Bắt đầu lượt mới sẽ thay thế lượt đang làm. Bạn có muốn tiếp tục?',()=>{run=null;start(a,exam)})
+ run={a,exam,i:0,v:{},checked:{}};go(exam?2:1)
+}
+function saveButton(q){return `<button class="save ${state.saved.includes(q.id)?'saved':''}" onclick="saveQ(${q.id},this)" aria-pressed="${state.saved.includes(q.id)}">${ic('save')}${state.saved.includes(q.id)?'Đã lưu':'Lưu câu'}</button>`}
+function saveQ(id,b){toggle(state.saved,id);if(tab===3)return library();$('#count').textContent=state.saved.length;b.outerHTML=saveButton(qs[id])}
+function library(){shell(hero('Dấu trang','Câu hỏi đã lưu','Xem lại những câu bạn muốn ghi nhớ hoặc luyện lại cả danh sách.')+(state.saved.length?`<div class="actions"><b>${state.saved.length} câu hỏi</b><button class="primary" onclick="start(state.saved.map(i=>qs[i]))">Luyện câu đã lưu</button></div>`+state.saved.map(id=>`<div class="panel box"><div class="row"><span class="green">${lessons[qs[id].l].title}</span>${saveButton(qs[id])}</div><h3>${qs[id].title}</h3><button class="outline" onclick="start([qs[${id}]])">Làm câu này</button></div>`).join(''):`<div class="panel box"><h2>Chưa lưu câu hỏi nào</h2><p>Chọn “Lưu câu” khi làm bài để thêm vào đây.</p><button class="primary" onclick="go(1)">Luyện tập</button></div>`))}
+function filled(q){let v=run.v[q.id];return q.num?/^[+-]?(?:\d+(?:[.,]\d*)?|[.,]\d+)$/.test((v||'').trim()):!!v?.length}
+function correct(q){let v=run.v[q.id];return filled(q)&&(q.num?Math.abs(Number(v.trim().replace(',','.'))-q.ans)<1e-8:v.length===q.ans.length&&q.ans.every(i=>v.includes(i)))}
+function record(q){if(state.wrong.includes(q.id)===correct(q))toggle(state.wrong,q.id)}
+function answer(q,v){return q.num?String(v).replace('.',','):v.map(i=>q.opts[i]).join(' · ')}
+function topicLinks(q){
+ return '<div class="topic-links">'+q.topics.map(topic=>'<button class="link" id="review-'+q.id+'-'+topic+'" onclick="reviewTopic('+q.id+','+topic+')">'+ic('book')+' Ôn lại lý thuyết · '+lessons[q.l].parts[topic][0]+' →</button>').join('')+'</div>'
+}
+function explain(q){let ok=correct(q);return `<div role="status" class="note ${ok?'':'bad'}"><b>${ok?'Chính xác':filled(q)?'Chưa đúng':'Chưa trả lời'}</b><p>Đáp án đúng · <b>${answer(q,q.ans)}</b></p>${q.why}</div>${!ok||run.finished?topicLinks(q):""}`}
+function navQs(){let {a,i,exam,checked}=run;$('#map').innerHTML=a.map((q,j)=>`<button aria-label="Câu ${j+1}" class="${i===j?'current':checked[q.id]||exam&&filled(q)?'answered':''}" onclick="jump(${j})">${j+1}</button>`).join('');$('#total').textContent=a.filter(q=>exam?filled(q):checked[q.id]).length+'/'+a.length+(exam?' đã trả lời':' đã kiểm tra')}
+function jump(i){run.i=i;question();scrollTo(0,0)}
+function question(){
+ let {a,i,exam,checked,v}=run,q=a[i],locked=checked[q.id],val=v[q.id]||[]
+ shell(`<div class="row spread"><h2>${exam?'Thi thử':'Luyện tập'}</h2><button class="outline" onclick="confirmAction('Kết thúc lượt này và quay lại chọn bài?',()=>{run=null;setup()})">Thoát lượt</button></div><div class="panel box"><div class="row"><span class="eyebrow">Câu ${i+1} / ${a.length}</span><span class="pill">${lessons[q.l].title}</span>${saveButton(q)}</div>
+ <h3 id="prompt">${q.title}</h3><p class="mut">${q.num?'Điền số, không kèm đơn vị.':'Chọn tất cả đáp án đúng. Có thể chỉ có một đáp án đúng.'}</p>
+ ${q.num?`<input type="text" inputmode="decimal" aria-labelledby="prompt" placeholder="Nhập kết quả" oninput="run.v[${q.id}]=this.value;navQs()" ${locked?'disabled':''}>`:q.opts.map((o,j)=>`<label class="choice ${locked?q.ans.includes(j)?'good':val.includes(j)?'bad':'':''}"><input type="checkbox" value="${j}" ${val.includes(j)?'checked':''} ${locked?'disabled':''} onchange="run.v[${q.id}]=Array.from(document.querySelectorAll('input:checked'),e=>+e.value);navQs()">${o}</label>`).join('')}
+ <div class="alert" role="alert"></div>${locked?explain(q):''}
+ <div class="actions"><button class="outline" ${i?'':'disabled'} onclick="jump(${i-1})">← Câu trước</button>
+ ${!exam&&!locked?'<button class="primary" onclick="checkQ()">Kiểm tra</button>':i<a.length-1?`<button class="primary" onclick="jump(${i+1})">Câu tiếp ${ic('arrow')}</button>`:exam?'<button class="primary" onclick="submitRun()">Nộp bài</button>':'<button class="primary" onclick="nextPending()">Hoàn thành</button>'}</div></div>
+ <div class="panel box"><div class="row spread"><b>Danh sách câu hỏi</b><span id="total" class="mut"></span></div><div id="map" class="numbers"></div>${exam&&i===a.length-1?'':`<button class="outline" onclick="submitRun()">${exam?'Nộp bài':'Xem kết quả'}</button>`}</div>`)
+ if(q.num)$('input').value=v[q.id]||'';navQs()
+}
+function checkQ(){let q=run.a[run.i];if(!filled(q))return $('.alert').textContent=q.num?'Hãy nhập một số hợp lệ.':'Hãy chọn ít nhất một đáp án.';run.checked[q.id]=true;record(q);question()}
+function nextPending(){let i=run.a.findIndex(q=>!run.checked[q.id]);i<0?finish():jump(i)}
+function submitRun(){let n=run.a.filter(q=>!filled(q)).length;confirmAction((n?'Còn '+n+' câu trống hoặc chưa hợp lệ, các câu này sẽ tính sai. ':'')+'Bạn muốn chấm điểm lượt này?',finish)}
+function finish(){run.finished=true;run.a.forEach(record);result()}
+function result(){
+ let {a,exam}=run,bad=a.filter(q=>!correct(q)),n=a.length-bad.length
+ shell(hero('Kết quả '+(exam?'thi thử':'luyện tập'),n+' / '+a.length+' câu đúng','Điểm '+Number((10*n/a.length).toFixed(2)).toLocaleString('vi-VN')+'/10 · '+bad.length+' câu sai hoặc bỏ trống')+`<div class="actions"><button class="outline" onclick="run=null;go(${exam?2:1})">Chọn lượt mới</button>${bad.length?'<button class="primary" onclick="start(run.a.filter(q=>!correct(q)))">Làm lại câu sai</button>':''}</div>`+a.map((q,i)=>`<div class="panel box"><div class="row"><b>Câu ${i+1} · ${lessons[q.l].title}</b>${saveButton(q)}</div><h3>${q.title}</h3><p>Bạn chọn · ${filled(q)?answer(q,run.v[q.id]):'—'}</p>${explain(q)}</div>`).join(''));scrollTo(0,0)
+}
+go(0)
+</script></html>

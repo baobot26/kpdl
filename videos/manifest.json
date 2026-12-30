@@ -1,0 +1,122 @@
+[
+  {
+    "id": "01-gioi-thieu-kpdl",
+    "lesson": 0,
+    "badge": "BÀI 01",
+    "title": "Truy vấn vs Khai phá & CRISP-DM",
+    "source": "1.KPDL - Gioi thieu.pdf",
+    "voice": "Adam bựa",
+    "duration": 45.2,
+    "file": "videos/01-gioi-thieu-kpdl.mp4",
+    "poster": "videos/posters/01-gioi-thieu-kpdl.jpg",
+    "size_mb": 6.63
+  },
+  {
+    "id": "02-hieu-du-lieu",
+    "lesson": 1,
+    "badge": "BÀI 02",
+    "title": "4 thang đo & Boxplot 1,5×IQR",
+    "source": "2. Hieu du lieu.pdf",
+    "voice": "Trúc Ly",
+    "duration": 36.3,
+    "file": "videos/02-hieu-du-lieu.mp4",
+    "poster": "videos/posters/02-hieu-du-lieu.jpg",
+    "size_mb": 5.28
+  },
+  {
+    "id": "03-tien-xu-ly-du-lieu",
+    "lesson": 2,
+    "badge": "BÀI 03",
+    "title": "Min–Max, Z-score & Trực giác PCA",
+    "source": "3. Tien xu ly du lieu.pdf",
+    "voice": "Hải Đăng",
+    "duration": 32.5,
+    "file": "videos/03-tien-xu-ly-du-lieu.mp4",
+    "poster": "videos/posters/03-tien-xu-ly-du-lieu.jpg",
+    "size_mb": 4.68
+  },
+  {
+    "id": "04-luat-ket-hop",
+    "lesson": 3,
+    "badge": "BÀI 04",
+    "title": "Support, Confidence, Lift & Apriori",
+    "source": "4. Luat ket hop.pdf",
+    "voice": "Adam bựa",
+    "duration": 36.8,
+    "file": "videos/04-luat-ket-hop.mp4",
+    "poster": "videos/posters/04-luat-ket-hop.jpg",
+    "size_mb": 5.33
+  },
+  {
+    "id": "05-phan-cum",
+    "lesson": 4,
+    "badge": "BÀI 05",
+    "title": "K-means vs DBSCAN & Silhouette",
+    "source": "5. Phan cum.pdf",
+    "voice": "Trúc Ly",
+    "duration": 26.8,
+    "file": "videos/05-phan-cum.mp4",
+    "poster": "videos/posters/05-phan-cum.jpg",
+    "size_mb": 3.86
+  },
+  {
+    "id": "06-cay-quyet-dinh",
+    "lesson": 5,
+    "badge": "BÀI 06",
+    "title": "Gini, Entropy & Gain Ratio",
+    "source": "6. Phan lop - Doc them.pdf",
+    "voice": "Hải Đăng",
+    "duration": 30.7,
+    "file": "videos/06-cay-quyet-dinh.mp4",
+    "poster": "videos/posters/06-cay-quyet-dinh.jpg",
+    "size_mb": 4.41
+  },
+  {
+    "id": "07-phan-lop",
+    "lesson": 6,
+    "badge": "BÀI 07",
+    "title": "Precision/Recall, Bayes & SVM",
+    "source": "7. Phan lop.pdf",
+    "voice": "Adam bựa",
+    "duration": 38.7,
+    "file": "videos/07-phan-lop.mp4",
+    "poster": "videos/posters/07-phan-lop.jpg",
+    "size_mb": 5.46
+  },
+  {
+    "id": "08-hoc-sau",
+    "lesson": 7,
+    "badge": "BÀI 08",
+    "title": "ReLU, CNN & Transformer",
+    "source": "7. Deep learning.pdf",
+    "voice": "Trúc Ly",
+    "duration": 36.3,
+    "file": "videos/08-hoc-sau.mp4",
+    "poster": "videos/posters/08-hoc-sau.jpg",
+    "size_mb": 5.29
+  },
+  {
+    "id": "09-nlp",
+    "lesson": 8,
+    "badge": "BÀI 09",
+    "title": "Tách từ tiếng Việt, NER & TF-IDF",
+    "source": "8. NLP.pdf",
+    "voice": "Hải Đăng",
+    "duration": 29.6,
+    "file": "videos/09-nlp.mp4",
+    "poster": "videos/posters/09-nlp.jpg",
+    "size_mb": 4.23
+  },
+  {
+    "id": "10-he-goi-y",
+    "lesson": 9,
+    "badge": "BÀI 10",
+    "title": "Lọc cộng tác, BPR & MRR/nDCG",
+    "source": "9. Recommendation system.pdf",
+    "voice": "Adam bựa",
+    "duration": 34.8,
+    "file": "videos/10-he-goi-y.mp4",
+    "poster": "videos/posters/10-he-goi-y.jpg",
+    "size_mb": 5.05
+  }
+]

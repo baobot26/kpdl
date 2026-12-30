@@ -1,0 +1,6 @@
+# Local build workspace, course PDFs, virtual environments, caches
+.work/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
