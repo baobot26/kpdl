@@ -4,7 +4,7 @@ Object.assign(icons,{
  formula:'M18 4H6l7 8-7 8h12M6 4v3m0 10v3',
  print:'M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11h1'
 })
-const tabs=[[5,'Tổng quan','home'],[0,'Lý thuyết','book'],[6,'Công thức','formula'],[1,'Tính toán','calc'],[7,'Trắc nghiệm','pen'],[2,'Thi thử','test'],[4,'Video ngắn','play']]
+const tabs=[[5,'Tổng quan','home'],[0,'Lý thuyết','book'],[8,'Slides','slides'],[6,'Công thức','formula'],[1,'Tính toán','calc'],[7,'Trắc nghiệm','pen'],[2,'Thi thử','test'],[4,'Video ngắn','play']]
 const isCalc=q=>q.num, isTheory=q=>!q.num
 const calc=bank.filter(isCalc),theoryBank=bank.filter(isTheory)
 const groupIDs=Object.keys(groups), inGroup=g=>calc.filter(q=>q.group===g)
@@ -22,6 +22,7 @@ function shell(content,side=false){
  if(run?.deadline&&!run.finished)showTime()
 }
 function go(t){
+ if(t===8)return openSlides(tab===0?state.id:tab===4?state.sid:undefined)
  tab=t;scrollTo(0,0)
  if(t===0)return theory()
  if(t===4)return shorts()
@@ -76,7 +77,7 @@ function launchCheck(id){
 }
 function lessonFocus(m){
  const nums=m.qs.filter(isCalc)
- return `<div class="focus"><span class="pill">${m.id>=7?'Ít câu lý thuyết':m.id===3?'Trọng tâm tính toán':'Trọng tâm ôn tập'}</span>
+ return `<div class="focus"><button class="outline green" onclick="openSlides(${m.id})">${ic("slides")} Xem slide bài ${pad(m.id+1)}</button><span class="pill">${m.id>=7?'Ít câu lý thuyết':m.id===3?'Trọng tâm tính toán':'Trọng tâm ôn tập'}</span>
  ${nums.length?`<button class="link" onclick="practiceSetup(1,'l${m.id}')">${ic('calc')}${nums.length} bài tính →</button>`:''}
  <button class="link" onclick="practiceSetup(7,'l${m.id}')">Luyện trắc nghiệm →</button></div>`
 }

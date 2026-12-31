@@ -178,7 +178,7 @@ function topicLinks(q){
 function explain(q){
  const ok=correct(q)
  return `<div role="status" class="note ${ok?'':'bad'}"><b>${ok?'Chính xác':filled(q)?'Chưa đúng':'Chưa trả lời'}</b><p>Đáp án đúng · <b>${answer(q,q.ans)}</b></p>
- ${q.steps?`<ol>${q.steps.map(step=>`<li>${step}</li>`).join('')}</ol>${q.figure}`:q.why}</div>${topicLinks(q)}`
+ ${q.steps?`<ol>${q.steps.map(step=>`<li>${step}</li>`).join('')}</ol>${q.figure}`:q.why}</div>${topicLinks(q)}${questionSlides(q)}`
 }
 function navQs(){
  const {a,i,exam,checked}=run
