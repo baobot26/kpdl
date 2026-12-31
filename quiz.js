@@ -179,10 +179,24 @@ function topicLinks(q){
  const ref=id?`<button class="link" id="review-${q.id}-formula" onclick="reference('${id}',${q.id})">${ic('formula')} Công thức · ${cards[id].title} →</button>`:''
  return '<div class="topic-links">'+ref+q.topics.map(t=>`<button class="link" id="review-${q.id}-${t}" onclick="reviewTopic(${q.id},${t})">${ic('book')} Ôn lại lý thuyết · ${lessons[q.l].parts[t][0]} →</button>`).join('')+'</div>'
 }
+function quickMath(q){
+ if(!q.math)return ''
+ const key=q.math.split(' ')[0]
+ return `<details class="quick-math"><summary id="review-${q.id}-formula">${ic('formula')}<span>Tra công thức · ${equations[key].label}</span>${ic('down')}</summary>
+ ${mathList(q.math)}
+ <button class="link" onclick="reference('${q.ref}',${q.id})">Xem ví dụ và lưu ý trong sổ tay →</button></details>`
+}
+function solutionMath(q){
+ if(!q.math)return ''
+ const [main,...parts]=q.math.split(' ')
+ const more=parts.length?`<details class="quick-math"><summary>Công thức thành phần ${ic('down')}</summary>${mathList(parts.join(' '))}</details>`:''
+ return mathBlock(main)+more
+}
 function explain(q){
  const ok=correct(q)
  return `<div role="status" class="note ${ok?'':'bad'}"><b>${ok?'Chính xác':filled(q)?'Chưa đúng':'Chưa trả lời'}</b><p>Đáp án đúng · <b>${answer(q,q.ans)}</b></p>
- ${q.steps?`<ol>${q.steps.map(step=>`<li>${step}</li>`).join('')}</ol>${q.figure}`:q.why}</div>${topicLinks(q)}${questionSlides(q)}`
+ ${solutionMath(q)}
+ ${q.steps?`<ol>${q.steps.map(step=>`<li>${inlineMath(step)}</li>`).join('')}</ol>${q.figure}`:inlineMath(q.why)}</div>${topicLinks(q)}${questionSlides(q)}`
 }
 function navQs(){
  const {a,i,exam,checked}=run
@@ -204,14 +218,15 @@ const answerFormats={
  code:'Nhập một mã số theo quy ước trong đề.'
 }
 function questionBody(q,active=false){
- const data=q.data?`<div class="raw"><span class="eyebrow">Dữ kiện</span>${q.data}</div>`:''
- const title=`<h3${active?' id="prompt"':''}>${q.title}</h3>`
+ const data=q.data?`<div class="raw"><span class="eyebrow">Dữ kiện</span>${inlineMath(q.data)}</div>`:''
+ const title=`<h3${active?' id="prompt"':''}>${inlineMath(q.title)}</h3>`
  if(!q.num){
   const instruction=q.tf?'Chọn Đúng hoặc Sai cho nhận định trên.':'Chọn đủ các đáp án đúng. Có thể chỉ có một đáp án đúng.'
   return title+(active?`<p class="mut">${instruction}</p>`:'')
  }
  const rounding=q.group&&!q.exact?' Làm tròn ở bước cuối đến 3 chữ số thập phân nếu cần (±0,0005).':''
- return data+title+`<p class="entry-guide"${active?' id="entry-guide"':''}><strong>${answerFormats[q.format]}</strong>${rounding}</p>`
+ const guide=active&&!run.exam&&!run.checked[q.id]?quickMath(q):''
+ return data+title+guide+`<p class="entry-guide"${active?' id="entry-guide"':''}><strong>${answerFormats[q.format]}</strong>${rounding}</p>`
 }
 function question(){
  const {a,i,exam,checked,v}=run,q=a[i],locked=checked[q.id],val=v[q.id]||[],level=run.hints[q.id]||0
@@ -224,7 +239,7 @@ function question(){
  <div class="${q.tf?'binary':''}">${input}</div>
  <div class="alert" role="alert"></div>
  ${q.group&&!exam?`<div class="hintbar">${locked||level>=q.hints.length?'':`<button class="link" onclick="hint()">Gợi ý ${level+1}/${q.hints.length}</button>`}<button class="link" onclick="reroll()">↻ Đổi dữ liệu</button></div>
- ${locked?'':q.hints.slice(0,level).map((h,i)=>`<p class="tip">${i+1}. ${h}</p>`).join('')}`:''}
+ ${locked?'':q.hints.slice(0,level).map((h,i)=>`<p class="tip">${i+1}. ${inlineMath(h)}</p>`).join('')}`:''}
  ${locked?explain(q):''}
  <div class="actions"><button class="outline" ${i?'':'disabled'} onclick="jump(${i-1})">← Câu trước</button>
  ${!exam&&!locked?'<button class="primary" onclick="checkQ()">Kiểm tra</button>':i<a.length-1?`<button class="primary" onclick="jump(${i+1})">Câu tiếp ${ic('arrow')}</button>`:exam?'<button class="primary" onclick="submitRun()">Nộp bài</button>':'<button class="primary" onclick="nextPending()">Hoàn thành</button>'}</div></div>
@@ -258,4 +273,6 @@ function result(){
  scrollTo(0,0)
 }
 $('#printout').innerHTML=printSheets()
-go(5)
+const initialFormula=new URLSearchParams(location.search).get('formula')
+if(Object.hasOwn(cards,initialFormula))reference(initialFormula)
+else go(5)

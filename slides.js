@@ -1,7 +1,7 @@
 // Use physical PDF pages. Some decks repeat or skip numbers in the slide footer.
 const slideCounts=[65,114,100,93,84,49,93,95,66,62]
 const slideAnchors={
- central:51,quart:64,variance:79,pearson:85,spearman:94,chi:97,
+ central:51,quart:64,variance:79,covariance:86,pearson:85,spearman:94,chi:97,
  missing:12,smooth:25,bins:37,norm:51,support:16,apriori:29,lift:68,
  point:12,set:15,linkage:32,sil:74,gini:33,entropy:39,pr:16,macro:21,
  bayes:55,bow:36,idf:39

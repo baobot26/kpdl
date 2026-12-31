@@ -8,7 +8,7 @@ const tabs=[[5,'Tổng quan','home'],[0,'Lý thuyết','book'],[8,'Slides','slid
 const isCalc=q=>q.num, isTheory=q=>!q.num
 const calc=bank.filter(isCalc),theoryBank=bank.filter(isTheory)
 const groupIDs=Object.keys(groups), inGroup=g=>calc.filter(q=>q.group===g)
-const savedPath='output/pdf/kpdl-4-mat-a4.pdf'
+const savedPath='output/pdf/kpdl-4-mat-a4.pdf?v=5'
 const guide=['KDD, CRISP-DM, dạng dữ liệu và nhiệm vụ','Thang đo, thống kê, biểu đồ hộp, tương quan','Làm sạch, biến đổi, giảm chiều và lấy mẫu','Apriori, FP-Growth và độ đo luật','Độ gần, phân cấp, K-means và DBSCAN','Hunt, tiêu chí chia và cắt tỉa','Đánh giá, Bayes, k-NN, SVM và bán giám sát','Hàm kích hoạt, CNN, RNN và Transformer','Tách từ, NER, BoW và TF-IDF','Lọc cộng tác, nội dung và xếp hạng']
 const menuTitle=t=>tabs.find(a=>a[0]===t)?.[1]||'Đã lưu'
 function shell(content,side=false){
@@ -93,8 +93,10 @@ function searchReference(){
  document.querySelectorAll('.chapterref').forEach((sec,i)=>{
   let visible=false
   sec.querySelectorAll('article').forEach(el=>{
-   const c=cards[el.id.slice(4)],keywords=groups[c.group]?.[1]||''
-   el.hidden=!!query&&!normalizeSearch([el.textContent,c.id,keywords,sheets[i][0]].join(' ')).includes(query)
+   const c=cards[el.id.slice(4)]
+   c.search??=normalizeSearch([c.title,c.id,aliases[c.id],groups[c.group]?.[1],referenceSections[i][0],c.body,c.trap,c.example,
+    ...c.formula.split(' ').flatMap(k=>[equations[k]?.label,equations[k]?.note])].join(' '))
+   el.hidden=!!query&&!c.search.includes(query)
    if(!el.hidden){visible=true;n++}
   })
   sec.hidden=!visible
@@ -105,9 +107,9 @@ function reference(ref='',origin=null){
  tab=6
  shell(`<div class="refhead"><div><div class="eyebrow">Sổ tay ôn tập</div><h1>Công thức & ví dụ</h1><p class="mut">4 mặt A4 · In hai mặt, lật cạnh dài, tỉ lệ 100%.</p></div>
  <div class="row"><a class="outline" href="${savedPath}" download>Tải PDF</a><button class="primary" onclick="window.print()">${ic('print')}In 4 mặt A4</button></div></div>
- <div class="filterbar"><input id="lookup" type="search" placeholder="Tìm công thức, ví dụ như Spearman, Gini, TF-IDF…" aria-label="Tra công thức" oninput="searchReference()"><span class="mut" id="matches" aria-live="polite"></span></div>
+ <div class="filterbar"><input id="lookup" type="search" placeholder="Tìm theo tên hoặc ký hiệu, ví dụ covariance, sxy, Gini…" aria-label="Tra công thức" oninput="searchReference()"><span class="mut" id="matches" aria-live="polite"></span></div>
  <div class="jumpbar">${sheets.map(([t],i)=>`<button class="outline" onclick="$('#lookup').value='';searchReference();$('#side${i}').scrollIntoView()">${i+1} · ${t}</button>`).join('')}</div>
- ${sheets.map(([title,sub,...cols],i)=>`<div class="chapterref" id="side${i}"><div class="section"><div class="eyebrow">Mặt 0${i+1}</div><h2>${title}</h2></div><div class="refs">${cols.flat().map(c=>cardHTML(c,true)).join('')}</div></div>`).join('')}`)
+ ${referenceSections.map(([title,sub,...cols],i)=>`<div class="chapterref" id="side${i}"><div class="section"><div class="eyebrow">${i<sheets.length?'Mặt 0'+(i+1):'Bổ sung trực tuyến'}</div><h2>${title}</h2></div><div class="refs">${cols.flat().map(c=>cardHTML(c,true)).join('')}</div></div>`).join('')}`)
  searchReference()
  if(!ref)return scrollTo(0,0)
  const el=$('#ref-'+ref)
@@ -116,7 +118,7 @@ function reference(ref='',origin=null){
  el.scrollIntoView({block:'start'})
 }
 function practiceGroup(g,ref){
- if(ref==='variance')return start(legacy.filter(q=>q.l===1&&q.title.includes('Phương sai')))
+ if(!g||ref==='variance')return start(legacy.filter(q=>q.ref===ref))
  practiceSetup(1,g)
  if(ref&&inGroup(g).some(q=>q.ref===ref)){$('#type').value=ref;pool()}
 }
