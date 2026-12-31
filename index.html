@@ -3,11 +3,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Tổng hợp lý thuyết, 10 video ngắn trực quan 9:16 và 80 câu hỏi luyện tập ôn thi cuối kỳ môn Khai phá dữ liệu.">
+<meta name="description" content="Tổng hợp lý thuyết, 10 video ngắn trực quan 9:16 và 240 câu hỏi, công thức và bản in 4 mặt A4 ôn thi cuối kỳ môn Khai phá dữ liệu.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://baobot26.github.io/kpdl/">
 <meta property="og:title" content="Khai phá dữ liệu · Ôn thi cuối kỳ">
-<meta property="og:description" content="10 bài lý thuyết, 10 video ngắn 9:16 thuyết minh tiếng Việt, 80 câu luyện tập và đề thi thử 20 câu.">
+<meta property="og:description" content="10 bài lý thuyết, 10 video ngắn 9:16 thuyết minh tiếng Việt, 240 câu luyện tập, đề thi thử tùy chỉnh và công thức in 4 mặt A4.">
 <meta property="og:image" content="https://baobot26.github.io/kpdl/videos/posters/01-gioi-thieu-kpdl.jpg">
 <meta property="og:image:width" content="720">
 <meta property="og:image:height" content="1280">
@@ -15,6 +15,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308786c'/%3E%3Cpath d='M12 22l20-10 20 10-20 10zM12 32l20 10 20-10M12 42l20 10 20-10' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <title>Khai phá dữ liệu · Ôn thi cuối kỳ</title>
 <div id="app"></div>
+<div id="printout"></div>
 <script type="text/plain" id="course">
 #Giới thiệu khai phá dữ liệu|Từ dữ liệu thô đến tri thức có ích cho việc ra quyết định.|1.KPDL - Gioi thieu
 Khai phá dữ liệu là gì?|6–18|Khai phá dữ liệu (Data Mining) là quá trình tìm các mẫu, quy luật hoặc mối quan hệ có ý nghĩa trong những tập dữ liệu lớn. Một mẫu có giá trị khi đủ tin cậy, mới, hữu ích và có thể hiểu được.|Khi dữ liệu giao dịch tăng nhanh, người quản lý khó đọc từng hóa đơn. Thuật toán có thể phát hiện các sản phẩm thường được mua cùng nhau để đề xuất cách bố trí hàng.|Ví dụ • Truy vấn cho biết hôm qua bán bao nhiêu gói cà phê. Khai phá giúp tìm những mặt hàng thường đi kèm cà phê.
@@ -33,7 +34,7 @@ Từ bài toán đến ứng dụng|42–50|Trong bán lẻ, có thể phân nh�
 Thuộc tính và thang đo|4–23|Định danh chỉ phân biệt nhóm, thứ bậc có thứ tự nhưng chưa chắc cách đều. Nhị phân có hai trạng thái, có thể bất đối xứng nếu sự hiện diện quan trọng hơn sự vắng mặt.|Thang khoảng có hiệu mang nghĩa nhưng mốc 0 quy ước (°C). Thang tỉ lệ có 0 thực (khối lượng). Rời rạc nhận giá trị đếm được, liên tục có thể nhận mọi giá trị trong khoảng.|Dễ nhầm • Mã sinh viên viết bằng số vẫn là định danh. Trung bình các mã không mô tả sinh viên điển hình.
 Cấu trúc và giả định khi khám phá|25–48|Đơn biến xem phân bố một biến, nhị biến xem quan hệ giữa hai biến, đa biến xét đồng thời nhiều thuộc tính. i.i.d. nghĩa là các quan sát độc lập và cùng phân phối.|Chuỗi thời gian có thể tự tương quan. Chuỗi ký hiệu giữ trật tự. Dữ liệu không gian có quan hệ lân cận, dữ liệu không–thời gian thêm yếu tố thời điểm. Đồ thị mô tả đỉnh và cạnh.|Ví dụ • Khi dự báo ngày mai, chia tập theo thời gian giúp tránh dùng dữ liệu tương lai để học quá khứ.
 Xu hướng trung tâm|51–60|Mean là tổng chia số phần tử. Trung vị là giá trị giữa sau sắp xếp, lấy trung bình hai số giữa nếu n chẵn. Mode là giá trị có tần suất cao nhất, có thể có nhiều mode.|Trung điểm khoảng là (min + max)/2. Mean và trung điểm dễ bị kéo bởi ngoại lệ. Với phân bố lệch phải điển hình, mean thường lớn hơn trung vị.|Trung bình có trọng số • x̄ = Σwᵢxᵢ / Σwᵢ. Với điểm 6 và 9 có trọng số 1 và 2, kết quả là 8.
-Độ phân tán và biểu đồ hộp|62–81|Range = max − min. Ba tứ phân vị Q1, Q2, Q3 ứng với 25%, 50%, 75%. Tóm tắt năm số thêm min và max. Hộp trải từ Q1 đến Q3, vạch giữa là Q2. Râu kiểu Tukey đến quan sát xa nhất còn trong hàng rào.|Phương sai tổng thể là trung bình bình phương độ lệch so với μ. Phương sai mẫu hiệu chỉnh chia tổng bình phương độ lệch so với x̄ cho n − 1. Độ lệch chuẩn là căn phương sai và cùng đơn vị với dữ liệu.|IQR = Q3 − Q1 • Điểm dưới Q1 − 1,5 × IQR hoặc trên Q3 + 1,5 × IQR là ngoại lệ tiềm năng.
+Độ phân tán và biểu đồ hộp|62–81|Range = max − min. Ba tứ phân vị Q1, Q2, Q3 ứng với 25%, 50%, 75%. Tóm tắt năm số thêm min và max. Hộp trải từ Q1 đến Q3, vạch giữa là Q2. Với phân vị Pₖ, quy tắc hạng gần nhất lấy số thứ ⌈nk/100⌉ trong dãy tăng. Khi đề yêu cầu chia hai nửa, lấy trung vị mỗi nửa để tìm Q1, Q3. Râu kiểu Tukey đến quan sát xa nhất còn trong hàng rào.|Phương sai tổng thể là trung bình bình phương độ lệch so với μ. Phương sai mẫu hiệu chỉnh chia tổng bình phương độ lệch so với x̄ cho n − 1. Độ lệch chuẩn là căn phương sai và cùng đơn vị với dữ liệu.|IQR = Q3 − Q1 • Điểm dưới Q1 − 1,5 × IQR hoặc trên Q3 + 1,5 × IQR là ngoại lệ tiềm năng.
 Pearson, Spearman và kiểm định χ²|84–106|Pearson r = cov(X,Y)/(σXσY) đo liên hệ tuyến tính từ −1 đến 1 khi hai độ lệch chuẩn khác 0. Spearman là Pearson trên thứ hạng, dùng hạng trung bình khi hòa, phù hợp liên hệ đơn điệu. Tương quan không chứng minh nhân quả.|Với hai biến phân loại, H₀ là độc lập. Lập bảng chéo, tính số kỳ vọng E = tổng hàng × tổng cột / N. Khi điều kiện xấp xỉ phù hợp, bác bỏ H₀ nếu p nhỏ hơn mức ý nghĩa.|χ² = Σ(O − E)²/E • Bậc tự do = (số hàng − 1)(số cột − 1). O là số quan sát trong ô.
 ?1|Thuộc tính nào có thang tỉ lệ?|Nhiệt độ °C|*Khối lượng theo kg|Mã vùng|*Chiều dài theo m|Khối lượng và chiều dài có mốc 0 thực.
 ?5|Chọn phát biểu đúng về tương quan.|*Spearman dùng hạng|Pearson bằng 0 chứng minh độc lập|*Pearson đo quan hệ tuyến tính|Tương quan cao chứng minh nhân quả|Quan hệ phi tuyến vẫn có thể cho r bằng 0.
@@ -71,8 +72,8 @@ FP-Growth và các cách biểu diễn|42–60|Đếm mục, bỏ mục hiếm, 
 =4|Confidence = 0,6 và support vế phải = 0,3. Tính lift.|2|0,6/0,3 = 2.
 =1|Từ một tập gồm 4 mục, có bao nhiêu luật có hợp hai vế bằng đúng tập này, trước khi lọc minconf?|14|Có 2⁴ cách chọn vế trái, loại tập rỗng và tập đầy đủ.
 #Phân cụm|Chọn độ đo, xây dựng cụm và đánh giá chất lượng khi chưa có nhãn.|5. Phan cum
-Độ gần giữa các đối tượng|6–22|Phân cụm hướng đến tương tự cao trong cụm và thấp giữa các cụm. Euclid = √Σ(xᵢ − yᵢ)², Manhattan = Σ∣xᵢ − yᵢ∣. Hamming đếm vị trí khác nhau trên chuỗi cùng chiều dài. Chuẩn hóa giúp tránh một biến lấn át do đơn vị.|Cosine so sánh hướng hai vector khác 0 bằng tích vô hướng chia tích độ dài. Jaccard cho hai tập có hợp khác rỗng bằng kích thước giao chia kích thước hợp. Khoảng cách thường lấy 1 trừ độ tương tự.|KL(P‖Q) = Σpᵢ log(pᵢ/qᵢ) • Độ phân kỳ này nói chung không đối xứng. Trong không gian nhiều chiều, khoảng cách gần và xa có thể khó phân biệt.
-Phân cụm phân cấp|26–35|Gộp dần bắt đầu với từng điểm riêng, ghép cặp cụm gần nhất và cập nhật khoảng cách. Tách dần đi từ một cụm lớn. Cắt cây phân cấp tại độ cao hoặc số cụm mong muốn.|Single linkage lấy khoảng cách nhỏ nhất giữa hai điểm khác cụm nên dễ nối chuỗi. Complete lấy lớn nhất, average lấy trung bình mọi cặp chéo. Gộp tham lam thường không hoàn tác.|Ví dụ • Khoảng cách chéo là 2, 4, 6, 8 thì single = 2, complete = 8 và average = 5.
+Độ gần giữa các đối tượng|6–22|Phân cụm hướng đến tương tự cao trong cụm và thấp giữa các cụm. Euclid = √Σ(xᵢ − yᵢ)², Manhattan = Σ∣xᵢ − yᵢ∣. Minkowski bậc p ≥ 1 lấy căn bậc p của tổng các lũy thừa bậc p của độ lệch tuyệt đối. Hamming đếm vị trí khác nhau trên chuỗi cùng chiều dài. Chuẩn hóa giúp tránh một biến lấn át do đơn vị.|Cosine so sánh hướng hai vector khác 0 bằng tích vô hướng chia tích độ dài. Jaccard cho hai tập có hợp khác rỗng bằng kích thước giao chia kích thước hợp. Khoảng cách thường lấy 1 trừ độ tương tự.|KL(P‖Q) = Σpᵢ log(pᵢ/qᵢ) • Độ phân kỳ này nói chung không đối xứng. Trong không gian nhiều chiều, khoảng cách gần và xa có thể khó phân biệt.
+Phân cụm phân cấp|26–35|Gộp dần bắt đầu với từng điểm riêng, ghép cặp cụm gần nhất và cập nhật khoảng cách. Tách dần đi từ một cụm lớn. Cắt cây phân cấp tại độ cao hoặc số cụm mong muốn.|Single linkage lấy khoảng cách nhỏ nhất giữa hai điểm khác cụm nên dễ nối chuỗi. Complete lấy lớn nhất, average lấy trung bình mọi cặp chéo. Centroid linkage dùng khoảng cách giữa hai tâm. Đường kính là khoảng cách lớn nhất trong một cụm. Gộp tham lam thường không hoàn tác.|Ví dụ • Khoảng cách chéo là 2, 4, 6, 8 thì single = 2, complete = 8 và average = 5.
 K-means và chọn k|37–48|Khởi tạo k tâm, gán mỗi điểm cho tâm gần nhất rồi cập nhật tâm bằng trung bình các điểm trong cụm. Lặp đến khi gán ổn định, dịch chuyển đủ nhỏ hoặc đạt giới hạn vòng lặp.|K-means nhạy với ngoại lệ, tỉ lệ và khởi tạo. Nên chạy nhiều lần. Phương pháp khuỷu tay tìm k mà tăng thêm cụm chỉ còn giảm SSE ít. Cụm cong hoặc có mật độ chênh lệch dễ gây khó khăn.|SSE = Σⱼ Σₓ∈Cⱼ ‖x − μⱼ‖² • Tối ưu cục bộ có thể khác nhau theo tâm ban đầu.
 DBSCAN và mật độ|50–59|Điểm lõi có ít nhất MinPts điểm trong bán kính ε, tính cả chính nó theo quy ước ở đây. Điểm biên nằm gần lõi nhưng không đủ láng giềng để làm lõi. Điểm không thuộc cụm nào là nhiễu.|Mở rộng cụm qua chuỗi điểm lõi, có thể kết thúc ở điểm biên. Hai điểm kết nối theo mật độ nếu cùng với tới được từ một điểm nguồn. DBSCAN tìm cụm hình bất kỳ mà không cần k, nhưng khó chọn một ε cho nhiều mật độ.|Dễ nhầm • Điểm biên được nhận vào cụm nhưng không tự mở rộng cụm sang các láng giềng của nó.
 Hopkins, BCubed và silhouette|61–81|Hopkins so sánh khoảng cách láng giềng của điểm ngẫu nhiên với điểm dữ liệu để xem có xu hướng tạo cụm hay không. Với quy ước tử số là tổng khoảng cách từ điểm ngẫu nhiên, gần 1 gợi ý có cụm, gần 0,5 gợi ý ngẫu nhiên.|Khi có nhãn, BCubed precision của một điểm là tỉ phần cùng lớp trong cụm của nó. Recall là tỉ phần cùng lớp được gom vào cụm đó. Lấy trung bình trên các điểm. Đánh giá ngoài xét độ thuần nhất, đầy đủ, bảo toàn cụm nhỏ và tác động của việc gom điểm nhiễu.|Silhouette • a là khoảng cách trung bình tới các điểm khác cùng cụm, b là trung bình nhỏ nhất tới một cụm khác. s = (b − a)/max(a,b). Gần 1 là tốt, gần 0 là sát biên, âm gợi ý gán nhầm.
@@ -84,7 +85,7 @@ Hopkins, BCubed và silhouette|61–81|Hopkins so sánh khoảng cách láng gi�
 =1|Tính độ tương tự Jaccard của {1,2,3} và {2,3,4}.|0.5|Giao có 2 mục, hợp có 4 mục.
 =3|Cụm một chiều có 2, 5, 8. Tâm mới của K-means là bao nhiêu?|5|(2 + 5 + 8)/3 = 5.
 =5|Với a = 2, b = 5, tính silhouette của điểm.|0.6|(5 − 2)/5 = 0,6.
-#Cây quyết định|Bài đọc thêm về thuật toán Hunt và cách chọn phép chia tốt nhất.|6. Phan lop - Doc them
+#Cây quyết định|Từ thuật toán Hunt đến cách chọn phép chia theo Gini và information gain.|6. Phan lop - Doc them
 Dự đoán và thuật toán Hunt|3–19|Mỗi nút trong kiểm tra một thuộc tính, cạnh là kết quả kiểm tra, lá cho nhãn dự đoán. Một mẫu đi từ gốc tới đúng một lá nếu các nhánh đầy đủ và loại trừ nhau.|Hunt xét tập mẫu tại nút. Nếu thuần nhất, tạo lá mang lớp đó. Nếu còn lẫn lớp, chọn phép chia và đệ quy. Nếu không thể tách thêm, dự đoán theo đa số. Nhánh rỗng có thể dùng lớp đa số của cha.|Ghi nhớ • Nhiều cây có thể phân loại đúng cùng một tập huấn luyện nhưng dự đoán khác nhau trên mẫu mới.
 Điều kiện kiểm tra thuộc tính|20–26|Định danh có thể tách nhiều nhánh theo giá trị hoặc gom thành hai nhóm. Với thứ bậc, nên giữ thứ tự khi chia. Với số liên tục, thường dùng x ≤ t và x > t.|Sắp xếp các giá trị khác nhau, thử trung điểm giữa hai giá trị liên tiếp và cập nhật số đếm lớp hai phía. Chọn theo độ giảm hỗn tạp có trọng số.|Ví dụ • Với 2, 2, 6, 10 có hai ngưỡng trung điểm là 4 và 8. Không tách hai quan sát cùng giá trị 2 bằng ngưỡng.
 Gini và sai số phân lớp|27–46|Gọi pᵢ là tỉ lệ lớp i tại nút. Gini = 1 − Σpᵢ². Sai số nếu dự đoán lớp đa số là 1 − max pᵢ. Cả hai bằng 0 ở nút thuần. Sai số có thể kém nhạy với thay đổi phân bố.|Tính hỗn tạp sau chia bằng tổng hỗn tạp từng con nhân tỉ lệ mẫu đi vào con đó. So trên cùng nút cha, ưu tiên tổng nhỏ nhất.|Ví dụ • Hai nút con có 8 và 2 mẫu với Gini 0,375 và 0. Gini sau chia là 0,8 × 0,375 = 0,3.
@@ -98,9 +99,9 @@ Entropy, information gain và gain ratio|27–49|Entropy H = −Σpᵢ log₂ p�
 =4|Nút nhị phân cân bằng được chia thành hai lá thuần. Information gain bằng bao nhiêu bit?|1|Entropy giảm từ 1 xuống 0.
 =4|Gain = 0,3 bit và SplitInfo = 1,5 bit. Tính gain ratio.|0.2|0,3/1,5 = 0,2.
 #Phân lớp|Học từ dữ liệu có nhãn, chọn bộ phân lớp và đọc các chỉ số đánh giá.|7. Phan lop
-Học có giám sát và đánh giá|3–22|Huấn luyện ánh xạ từ đặc trưng sang nhãn, sau đó áp dụng cho mẫu mới. Phân lớp nhị phân có hai lớp, đa lớp chọn một trong nhiều lớp, đa nhãn cho phép nhiều nhãn đồng thời. Hồi quy dự đoán đại lượng liên tục.|TP và TN là dự đoán đúng dương và âm. FP là báo động giả, FN là bỏ sót. Accuracy = (TP + TN)/N có thể cao khi lệch lớp. Precision P = TP/(TP + FP), recall R = TP/(TP + FN).|F1 = 2PR/(P + R) • ROC vẽ TPR (recall) theo FPR = FP/(FP + TN) khi đổi ngưỡng. Macro lấy trung bình chỉ số từng lớp, micro gộp số đếm rồi tính.
+Học có giám sát và đánh giá|3–22|Huấn luyện ánh xạ từ đặc trưng sang nhãn, sau đó áp dụng cho mẫu mới. Phân lớp nhị phân có hai lớp, đa lớp chọn một trong nhiều lớp, đa nhãn cho phép nhiều nhãn đồng thời. Hồi quy dự đoán đại lượng liên tục.|TP và TN là dự đoán đúng dương và âm. FP là báo động giả, FN là bỏ sót. Accuracy = (TP + TN)/N có thể cao khi lệch lớp. Precision P = TP/(TP + FP), recall R = TP/(TP + FN).|F1 = 2PR/(P + R) • ROC vẽ TPR (recall) theo FPR = FP/(FP + TN) khi đổi ngưỡng. Macro lấy trung bình từng chỉ số qua các lớp. Macro-F1 là trung bình các F1. Micro gộp TP, FP, FN rồi tính. Với đa lớp đơn nhãn xét đủ lớp, micro-P, micro-R và micro-F1 đều bằng accuracy.
 Cây quyết định và luật phân lớp|25–52|ID3 chọn thuộc tính có information gain lớn nhất rồi chia đệ quy. Cây sâu dễ học cả nhiễu. Tiền cắt tỉa dừng sớm, hậu cắt tỉa thay nhánh ít hữu ích bằng lá sau khi dựng cây.|Mỗi đường gốc đến lá cho một luật IF–THEN. Các điều kiện dọc đường nối bằng phép AND. Có thể học luật trực tiếp bằng cách thêm điều kiện để tăng độ chính xác, hoặc rút luật từ cây rồi bỏ điều kiện thừa như C4.5rules.|Độ phủ • Số mẫu thỏa tiền đề chia tổng mẫu. Độ chính xác luật là số thỏa cả tiền đề và kết luận chia số thỏa tiền đề.
-Bayes và Naïve Bayes|53–64|Bayes cập nhật xác suất tiên nghiệm P(C) bằng khả năng sinh dữ liệu P(x∣C). Naïve Bayes giả định các thuộc tính độc lập có điều kiện khi biết lớp. Khi so sánh lớp cho cùng x, mẫu số P(x) là chung.|Ước lượng các xác suất từ tập học, nhân với tiên nghiệm rồi chọn điểm lớn nhất. Một tần suất bằng 0 có thể triệt tiêu tích, có thể dùng làm trơn Laplace. Cộng log giúp tránh tràn dưới.|P(C∣x) = P(C)P(x∣C)/P(x) • Điểm Naïve Bayes = P(C) × ∏ᵢ P(xᵢ∣C).
+Bayes và Naïve Bayes|53–64|Bayes cập nhật xác suất tiên nghiệm P(C) bằng khả năng sinh dữ liệu P(x∣C). Naïve Bayes giả định các thuộc tính độc lập có điều kiện khi biết lớp. Khi so sánh lớp cho cùng x, mẫu số P(x) là chung.|Ước lượng các xác suất từ tập học, nhân với tiên nghiệm rồi chọn điểm lớn nhất. Một tần suất bằng 0 có thể triệt tiêu tích, có thể dùng làm trơn Laplace. Với thuộc tính có k mức, tần suất có điều kiện sau cộng 1 là (số lần trong lớp + 1)/(cỡ lớp + k). Cộng log giúp tránh tràn dưới.|P(C∣x) = P(C)P(x∣C)/P(x) • Điểm Naïve Bayes = P(C) × ∏ᵢ P(xᵢ∣C).
 k-NN và SVM|65–70|k-NN lưu dữ liệu học, tìm k láng giềng gần nhất rồi bỏ phiếu, có thể gán trọng số cao hơn cho điểm gần. k nhỏ nhạy nhiễu, k lớn có thể làm mờ ranh giới. Thang đo ảnh hưởng trực tiếp kết quả.|SVM tuyến tính tìm siêu phẳng phân tách có biên rộng. Các vector hỗ trợ chi phối biên. Biên mềm cho phép vi phạm với chi phí phạt, kernel hỗ trợ ranh giới phi tuyến.|f(x) = wᵀx + b • Dự đoán theo dấu của f, điểm trên siêu phẳng có f = 0.
 Học bán giám sát|71–87|Kết hợp ít dữ liệu có nhãn với nhiều dữ liệu chưa nhãn. Hữu ích khi cấu trúc dữ liệu phản ánh lớp, chẳng hạn các điểm gần nhau thường cùng nhãn và biên đi qua vùng thưa. Giả định sai có thể làm giảm chất lượng.|EM luân phiên ước lượng phân bố nhãn ẩn rồi cập nhật tham số mô hình sinh. Self-training bổ sung nhãn giả tin cậy của chính mô hình. Co-training dùng hai góc nhìn để gán nhãn cho nhau. S3VM ưu tiên biên qua vùng mật độ thấp.|Rủi ro • Nhãn giả sai có thể được củng cố qua nhiều vòng. Theo dõi trên tập có nhãn độc lập và giới hạn số vòng.
 ?1|Khi cần giảm bỏ sót lớp dương, chỉ số nào trực tiếp đo tỉ lệ tìm thấy trong số dương thật?|Accuracy|Precision|*Recall|FPR|Recall có mẫu số TP + FN.
@@ -129,7 +130,7 @@ Transformer và mô hình ngôn ngữ|82–94|Self-attention tạo query, key v�
 Các mức phân tích ngôn ngữ|3–17|Hình thái học xét cấu tạo từ, cú pháp xét quan hệ ngữ pháp, ngữ nghĩa xét ý nghĩa. Phân tích diễn ngôn nối thông tin qua nhiều câu, ngữ dụng xét mục đích trong bối cảnh.|Khó khăn gồm nhập nhằng từ và cấu trúc, biến thể viết, từ mới và tri thức ngầm. Chọn đơn vị xử lý từ âm tiết, từ, cụm, câu đến văn bản tùy bài toán.|Ví dụ • “Đường” trong “đường về nhà” và “đường trong trà” cần ngữ cảnh để phân biệt.
 Tiền xử lý và gán nhãn|18–28|Tách câu cần xử lý dấu chấm trong viết tắt. Tokenizer tách đơn vị đầu vào, chuẩn hóa xử lý cách viết và chính tả. Trong tiếng Việt, khoảng trắng thường ngăn cách âm tiết nên một từ có thể chứa nhiều tiếng.|Tách từ xác định biên từ. POS gán từ loại như danh từ, động từ. Chunking gom cụm nông, phân tích phụ thuộc tìm quan hệ giữa từ trung tâm và từ phụ thuộc.|Ví dụ • “Sinh_viên học khai_phá dữ_liệu” minh họa việc nối các tiếng của một đơn vị từ.
 Phân loại và trích xuất thông tin|29–35|Phân loại văn bản gán nhãn như chủ đề hoặc cảm xúc. NER xác định đoạn văn bản và loại thực thể như người, địa danh, tổ chức. Trích xuất quan hệ xác định liên hệ và hướng giữa các thực thể.|Trích xuất sự kiện nhận diện sự việc, tác nhân, thời gian, địa điểm và vai trò. Cần phân biệt việc nhận ra tên với việc hiểu quan hệ giữa các tên.|Ví dụ • Trong “Lan gia nhập công ty A năm 2024”, Lan là người, công ty A là tổ chức, gia nhập là sự kiện và 2024 là thời gian.
-BoW, TF-IDF và embedding|36–47|Bag-of-words tạo vector theo từ vựng, thường đếm số lần xuất hiện và bỏ thứ tự. TF có thể là số đếm, nhị phân hoặc tần suất chuẩn hóa. DF đếm số tài liệu có từ, mỗi tài liệu chỉ tính một lần.|IDF giảm trọng số từ xuất hiện trong nhiều tài liệu. Có nhiều cách làm trơn và cơ số log. Embedding tĩnh như Word2Vec học vector đặc theo ngữ cảnh huấn luyện, embedding ngữ cảnh thay đổi theo từng lần dùng.|TF-IDF = TF × log(N/DF) • Với TF thô = 3, N = 100, DF = 10 và log₁₀, kết quả là 3.
+BoW, TF-IDF và embedding|36–47|Bag-of-words tạo vector theo từ vựng, thường đếm số lần xuất hiện và bỏ thứ tự. TF có thể là số đếm, nhị phân, tần suất chuẩn hóa hoặc 1 + log(số đếm) khi số đếm dương và 0 nếu từ vắng mặt. DF đếm số tài liệu có từ, mỗi tài liệu chỉ tính một lần.|IDF giảm trọng số từ xuất hiện trong nhiều tài liệu. Có nhiều cách làm trơn và cơ số log. Embedding tĩnh như Word2Vec học vector đặc theo ngữ cảnh huấn luyện, embedding ngữ cảnh thay đổi theo từng lần dùng.|TF-IDF = TF × log(N/DF) • Với TF thô = 3, N = 100, DF = 10 và log₁₀, kết quả là 3.
 Ứng dụng và lựa chọn mô hình|48–66|Tóm tắt trích chọn lấy câu sẵn có, tóm tắt sinh có thể viết lại. Hỏi đáp tìm hoặc sinh câu trả lời, chatbot còn duy trì ngữ cảnh hội thoại. ASR chuyển tiếng nói thành chữ, TTS thực hiện chiều ngược lại.|Có thể dùng luật, đặc trưng thống kê hoặc học biểu diễn. CNN bắt mẫu cục bộ, RNN xử lý chuỗi, GNN khai thác đồ thị, Transformer dùng attention. Từ điển, kho ngữ liệu và dữ liệu gán nhãn tiếng Việt phục vụ huấn luyện và đánh giá.|Chọn tác vụ • Gán một chủ đề cho cả bài là phân loại. Tìm mọi địa danh trong bài là gán nhãn theo đoạn.
 ?3|Đâu là nhiệm vụ của NER?|*Tìm đoạn chứa tên người|Dịch cả câu|*Gán loại tổ chức cho tên công ty|Tổng hợp giọng nói|NER xác định biên và loại thực thể.
 ?2|Chọn phát biểu đúng về tiếng Việt.|*Một từ có thể gồm nhiều tiếng|Mỗi dấu cách luôn là ranh giới từ|*Gán POS xác định từ loại|Tách câu và tách từ là một|Phải phân biệt âm tiết, từ và câu.
@@ -199,6 +200,7 @@ Liên hệ giữa các mục|44–49|Liên hệ đồng xuất hiện dùng các
 @media(max-width:1060px){.site-note{padding:0 22px 26px}}
 @media(max-width:560px){.site-note{padding:0 14px 22px;font-size:12px}}
 </style>
+<link rel="stylesheet" href="review.css?v=2">
 <script>
 const $=s=>document.querySelector(s),icons={brand:'M2 7l10-5 10 5-10 5z M2 12l10 5 10-5M2 17l10 5 10-5',book:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',play:'M8 5v14l11-7z',pen:'M14 5l5 5M3 21l5-1L21 7q1-1 0-2l-2-2q-1-1-2 0L4 16z',test:'M9 5H5v17h14V5h-4M9 3h6v4H9zM9 12h6m-6 5h4',save:'M6 3h12v18l-6-4-6 4z',down:'M6 9l6 6 6-6',right:'M9 6l6 6-6 6',ok:'M4 12l5 5L20 6',list:'M9 6h12M9 12h12M9 18h12M3 6h1m-1 6h1m-1 6h1',all:'M7 9l5-5 5 5M7 15l5 5 5-5',arrow:'M3 12h18m-7-7 7 7-7 7',prev:'M18 15l-6-6-6 6',next:'M6 9l6 6 6-6'}
 const ic=k=>'<svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[k]+'"/></svg>'
@@ -235,15 +237,12 @@ const SHORTS=[
 ]
 const fmtDur=s=>Math.round(s)+'s'
 const key='kpdl-review-v1',pad=n=>String(n).padStart(2,'0')
-let state={read:[],saved:[],wrong:[],watched:[],id:0,sid:0,autoplay:true},tab=0,run=null
+let state={read:[],saved:[],wrong:[],watched:[],id:0,sid:0,autoplay:true,stats:{},seeds:{saved:{},wrong:{}},ticks:[]},tab=5,run=null
 try{Object.assign(state,JSON.parse(localStorage.getItem(key)))}catch{}
 if(!Array.isArray(state.watched))state.watched=[]
 if(typeof state.sid!=='number')state.sid=0
 if(typeof state.autoplay!=='boolean')state.autoplay=true
 function persist(){try{localStorage.setItem(key,JSON.stringify(state))}catch{}}
-function shell(content,side=false){
- $('#app').innerHTML=`<header><div class="bar"><div class="logo"><span class="brand">${ic('brand')}</span><div>Khai phá dữ liệu<small>Ôn thi cuối kỳ</small></div></div><nav>${[[0,'Lý thuyết','book'],[4,'Video ngắn','play'],[1,'Luyện tập','pen'],[2,'Thi thử','test']].map(([idx,s,ico])=>`<button class="${tab===idx?'on':''}" onclick="go(${idx})">${ic(ico)}${s}</button>`).join('')}</nav><button class="outline save ${tab===3?'on':''}" onclick="go(3)">${ic('save')} Đã lưu <span id="count">${state.saved.length}</span></button></div></header><main>${side?sidebar():''}<section class="${side?'content':tab===4?'shorts-wrap':'center'}">${content}</section></main><footer class="site-note">Bản tổng hợp ôn tập cá nhân — không phải tài liệu hay cấu trúc đề thi chính thức của môn học.</footer>`
-}
 function sidebar(){return `<aside><button class="outline mobile" onclick="$('.chapters').classList.toggle('show')">${ic('list')} Danh sách bài học · ${pad(state.id+1)}/10 ${ic('down')}</button><div class="panel chapters"><div class="row spread">Danh sách bài học <span class="pill">10 bài</span></div>${lessons.map((m,i)=>`<button class="${state.id===i?'on':''}" onclick="lesson(${i})"><span class="num">${pad(i+1)}</span>${i===0?'Giới thiệu KPDL':m.title}${state.read.includes(i)?ic('ok'):state.id===i?ic('right'):''}</button>`).join('')}<div class="progress"><div class="row spread"><b>Tiến độ đọc</b><b class="green">${state.read.length}/10</b></div><div class="track"><div style="width:${state.read.length*10}%"></div></div></div></div></aside>`}
 function hero(label,title,desc,meta=''){return `<div class="hero">${art}<div><div class="eyebrow">${label}</div><h1>${title}</h1><p>${desc}</p>${meta}</div></div>`}
 function lesson(i){state.id=i;persist();go(0)}
@@ -253,7 +252,7 @@ function doneText(){return ic('ok')+(state.read.includes(state.id)?'Đã đọc 
 function expandAll(){let open=!!$('details:not([open])');document.querySelectorAll('details').forEach(d=>d.open=open);expandLabel()}
 function expandLabel(){if($('#expand'))$('#expand').innerHTML=ic('all')+($('details:not([open])')?'Mở tất cả':'Thu gọn')}
 function reviewTopic(id,topic){
- const q=qs[id]
+ const q=run.a.find(x=>x.id===id)
  state.id=q.l
  persist()
  tab=0
@@ -263,8 +262,9 @@ function reviewTopic(id,topic){
  back.scrollIntoView({block:'start'})
 }
 function returnToQuiz(id,topic){
- go(run.exam?2:1)
+ go(run.tab)
  const link=$('#review-'+id+'-'+topic)
+ if(!link)return
  link.focus({preventScroll:true})
  link.closest('.box').scrollIntoView({block:'center'})
 }
@@ -272,8 +272,9 @@ function theory(topic=0,origin=null){
  const back=origin?'<button class="outline green" id="backToQuestion" onclick="returnToQuiz('+origin.id+','+topic+')">← Quay lại câu '+(run.a.indexOf(origin)+1)+' · '+(run.finished?'Kết quả':'Luyện tập')+'</button>':''
  let m=lessons[state.id]
  shell(hero('Bài '+pad(m.id+1),m.title,m.desc,`<div class="meta"><span>${ic('book')}${m.parts.length} chủ đề</span><span>${ic('pen')}${m.qs.length} câu luyện tập</span><span>${ic('play')}1 Short (${fmtDur(SHORTS[m.id].d)})</span></div>`)+`
+ ${lessonFocus(m)}
  <div class="row spread section"><h2>Nội dung ôn tập</h2><button class="link" id="expand" onclick="expandAll()"></button></div>
- ${m.parts.map(([t,pg,p,b,n],i)=>`${i===topic?back:''}<details ${i===topic?'open':''} ontoggle="expandLabel()"><summary><span class="row"><span class="num">${i+1}</span>${t}</span>${ic('down')}</summary><div class="body"><p>${p}</p><p>${b}</p><div class="note">${n.includes(' • ')?'<b>'+n.replace(' • ','</b> · '):n}</div><div class="source">${m.file}.pdf · Trang ${pg}</div></div></details>`).join('')}
+ ${m.parts.map(([t,pg,p,b,n],i)=>`${i===topic?back:''}<details ${i===topic?'open':''} ontoggle="expandLabel()"><summary><span class="row"><span class="num">${i+1}</span>${t}</span>${ic('down')}</summary><div class="body"><p>${p}</p><p>${b}</p><div class="note">${n.includes(' • ')?'<b>'+n.replace(' • ','</b> · '):n}</div>${related(m.id,i)}<div class="source">${m.file}.pdf · Trang ${pg}</div></div></details>`).join('')}
  <div class="actions"><button class="outline" id="done" onclick="done()">${doneText()}</button><button class="outline green" onclick="openShort(${m.id})">${ic('play')}Xem video ngắn (${fmtDur(SHORTS[m.id].d)})</button><button class="primary" onclick="start(lessons[state.id].qs)">Luyện tập bài này ${ic('arrow')}</button></div>
  <div class="actions">${m.id?'<button class="link" onclick="lesson(state.id-1)">← Bài trước</button>':'<span></span>'}${m.id<9?'<button class="link" onclick="lesson(state.id+1)">Bài tiếp theo →</button>':''}</div>`,true)
  expandLabel()
@@ -317,54 +318,12 @@ document.addEventListener('keydown',e=>{
  if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault();stepShort(1)}
  if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault();stepShort(-1)}
 })
-function go(t){tab=t;scrollTo(0,0);if(!t)return theory();if(t===4)return shorts();if(t===3)return library();if(run&&run.exam===(t===2))return run.finished?result():question();setup()}
 const shuffle=a=>{let b=a.slice();for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
-function setup(){
- let exam=tab===2
- shell(hero(exam?'Thi thử':'Luyện tập',exam?'Đề tổng hợp':'Luyện theo bài',exam?'20 câu từ đủ 10 bài. Xem điểm và lời giải sau khi nộp bài.':'Chọn phạm vi ôn tập. Kiểm tra từng câu để xem lời giải ngay.')+`<div class="panel box"><h2>${exam?'Cách làm bài':'Tùy chọn luyện tập'}</h2>${exam?`<p>Mỗi bài có 1 câu chọn đáp án và 1 câu điền số, lấy ngẫu nhiên. Mỗi câu đúng được 0,5 điểm. Không giới hạn thời gian.</p>`:`
- <label>Phạm vi<select id="scope" onchange="pool()"><option value="all">Tất cả bài học</option>${lessons.map(m=>`<option value="${m.id}" ${m.id===state.id?'selected':''}>${pad(m.id+1)} · ${m.title}</option>`).join('')}<option value="wrong">Câu sai và bỏ trống (${state.wrong.length})</option><option value="saved">Đã lưu (${state.saved.length})</option></select></label><label>Dạng câu hỏi<select id="type" onchange="pool()"><option value="all">Cả hai dạng</option><option value="multi">Chọn đáp án đúng</option><option value="num">Điền số</option></select></label>`}
- <p class="mut">Câu chọn đáp án có thể có một hoặc nhiều đáp án đúng. Chọn đủ và chính xác để được điểm. Với câu điền số, bạn có thể dùng dấu phẩy hoặc dấu chấm thập phân.</p>
- <div class="actions"><b id="size">${exam?'20 câu · Thang điểm 10':''}</b><button class="primary" id="begin" onclick="${exam?'mock()':'start(shuffle(pool()))'}">Bắt đầu ${exam?'thi thử':'luyện tập'} ${ic('arrow')}</button></div></div>`)
- if(!exam)pool()
-}
-function pool(){let s=$('#scope').value,t=$('#type').value,a=qs.filter(q=>(s==='all'||q.l===+s||state[s]?.includes(q.id))&&(t==='all'||q.num===(t==='num')));$('#size').textContent=a.length?a.length+' câu hỏi':'Chưa có câu phù hợp';$('#begin').disabled=!a.length;return a}
-function mock(){start(shuffle(lessons.flatMap(m=>[true,false].map(n=>shuffle(m.qs.filter(q=>q.num===n))[0]))),true)}
 function confirmAction(msg,fn){let d=document.createElement('dialog');d.innerHTML=`<p>${msg}</p><div class="actions"><button class="outline">Quay lại</button><button class="primary">Xác nhận</button></div>`;document.body.append(d);d.onclose=()=>d.remove();d.querySelector('button').onclick=()=>d.close();d.querySelector('.primary').onclick=()=>{d.close();fn()};d.showModal()}
-function start(a,exam=false){
- if(run&&!run.finished)return confirmAction('Bắt đầu lượt mới sẽ thay thế lượt đang làm. Bạn có muốn tiếp tục?',()=>{run=null;start(a,exam)})
- run={a,exam,i:0,v:{},checked:{}};go(exam?2:1)
-}
-function saveButton(q){return `<button class="save ${state.saved.includes(q.id)?'saved':''}" onclick="saveQ(${q.id},this)" aria-pressed="${state.saved.includes(q.id)}">${ic('save')}${state.saved.includes(q.id)?'Đã lưu':'Lưu câu'}</button>`}
-function saveQ(id,b){toggle(state.saved,id);if(tab===3)return library();$('#count').textContent=state.saved.length;b.outerHTML=saveButton(qs[id])}
-function library(){shell(hero('Dấu trang','Câu hỏi đã lưu','Xem lại những câu bạn muốn ghi nhớ hoặc luyện lại cả danh sách.')+(state.saved.length?`<div class="actions"><b>${state.saved.length} câu hỏi</b><button class="primary" onclick="start(state.saved.map(i=>qs[i]))">Luyện câu đã lưu</button></div>`+state.saved.map(id=>`<div class="panel box"><div class="row"><span class="green">${lessons[qs[id].l].title}</span>${saveButton(qs[id])}</div><h3>${qs[id].title}</h3><button class="outline" onclick="start([qs[${id}]])">Làm câu này</button></div>`).join(''):`<div class="panel box"><h2>Chưa lưu câu hỏi nào</h2><p>Chọn “Lưu câu” khi làm bài để thêm vào đây.</p><button class="primary" onclick="go(1)">Luyện tập</button></div>`))}
-function filled(q){let v=run.v[q.id];return q.num?/^[+-]?(?:\d+(?:[.,]\d*)?|[.,]\d+)$/.test((v||'').trim()):!!v?.length}
-function correct(q){let v=run.v[q.id];return filled(q)&&(q.num?Math.abs(Number(v.trim().replace(',','.'))-q.ans)<1e-8:v.length===q.ans.length&&q.ans.every(i=>v.includes(i)))}
-function record(q){if(state.wrong.includes(q.id)===correct(q))toggle(state.wrong,q.id)}
-function answer(q,v){return q.num?String(v).replace('.',','):v.map(i=>q.opts[i]).join(' · ')}
-function topicLinks(q){
- return '<div class="topic-links">'+q.topics.map(topic=>'<button class="link" id="review-'+q.id+'-'+topic+'" onclick="reviewTopic('+q.id+','+topic+')">'+ic('book')+' Ôn lại lý thuyết · '+lessons[q.l].parts[topic][0]+' →</button>').join('')+'</div>'
-}
-function explain(q){let ok=correct(q);return `<div role="status" class="note ${ok?'':'bad'}"><b>${ok?'Chính xác':filled(q)?'Chưa đúng':'Chưa trả lời'}</b><p>Đáp án đúng · <b>${answer(q,q.ans)}</b></p>${q.why}</div>${!ok||run.finished?topicLinks(q):""}`}
-function navQs(){let {a,i,exam,checked}=run;$('#map').innerHTML=a.map((q,j)=>`<button aria-label="Câu ${j+1}" class="${i===j?'current':checked[q.id]||exam&&filled(q)?'answered':''}" onclick="jump(${j})">${j+1}</button>`).join('');$('#total').textContent=a.filter(q=>exam?filled(q):checked[q.id]).length+'/'+a.length+(exam?' đã trả lời':' đã kiểm tra')}
-function jump(i){run.i=i;question();scrollTo(0,0)}
-function question(){
- let {a,i,exam,checked,v}=run,q=a[i],locked=checked[q.id],val=v[q.id]||[]
- shell(`<div class="row spread"><h2>${exam?'Thi thử':'Luyện tập'}</h2><button class="outline" onclick="confirmAction('Kết thúc lượt này và quay lại chọn bài?',()=>{run=null;setup()})">Thoát lượt</button></div><div class="panel box"><div class="row"><span class="eyebrow">Câu ${i+1} / ${a.length}</span><span class="pill">${lessons[q.l].title}</span>${saveButton(q)}</div>
- <h3 id="prompt">${q.title}</h3><p class="mut">${q.num?'Điền số, không kèm đơn vị.':'Chọn tất cả đáp án đúng. Có thể chỉ có một đáp án đúng.'}</p>
- ${q.num?`<input type="text" inputmode="decimal" aria-labelledby="prompt" placeholder="Nhập kết quả" oninput="run.v[${q.id}]=this.value;navQs()" ${locked?'disabled':''}>`:q.opts.map((o,j)=>`<label class="choice ${locked?q.ans.includes(j)?'good':val.includes(j)?'bad':'':''}"><input type="checkbox" value="${j}" ${val.includes(j)?'checked':''} ${locked?'disabled':''} onchange="run.v[${q.id}]=Array.from(document.querySelectorAll('input:checked'),e=>+e.value);navQs()">${o}</label>`).join('')}
- <div class="alert" role="alert"></div>${locked?explain(q):''}
- <div class="actions"><button class="outline" ${i?'':'disabled'} onclick="jump(${i-1})">← Câu trước</button>
- ${!exam&&!locked?'<button class="primary" onclick="checkQ()">Kiểm tra</button>':i<a.length-1?`<button class="primary" onclick="jump(${i+1})">Câu tiếp ${ic('arrow')}</button>`:exam?'<button class="primary" onclick="submitRun()">Nộp bài</button>':'<button class="primary" onclick="nextPending()">Hoàn thành</button>'}</div></div>
- <div class="panel box"><div class="row spread"><b>Danh sách câu hỏi</b><span id="total" class="mut"></span></div><div id="map" class="numbers"></div>${exam&&i===a.length-1?'':`<button class="outline" onclick="submitRun()">${exam?'Nộp bài':'Xem kết quả'}</button>`}</div>`)
- if(q.num)$('input').value=v[q.id]||'';navQs()
-}
-function checkQ(){let q=run.a[run.i];if(!filled(q))return $('.alert').textContent=q.num?'Hãy nhập một số hợp lệ.':'Hãy chọn ít nhất một đáp án.';run.checked[q.id]=true;record(q);question()}
-function nextPending(){let i=run.a.findIndex(q=>!run.checked[q.id]);i<0?finish():jump(i)}
-function submitRun(){let n=run.a.filter(q=>!filled(q)).length;confirmAction((n?'Còn '+n+' câu trống hoặc chưa hợp lệ, các câu này sẽ tính sai. ':'')+'Bạn muốn chấm điểm lượt này?',finish)}
-function finish(){run.finished=true;run.a.forEach(record);result()}
-function result(){
- let {a,exam}=run,bad=a.filter(q=>!correct(q)),n=a.length-bad.length
- shell(hero('Kết quả '+(exam?'thi thử':'luyện tập'),n+' / '+a.length+' câu đúng','Điểm '+Number((10*n/a.length).toFixed(2)).toLocaleString('vi-VN')+'/10 · '+bad.length+' câu sai hoặc bỏ trống')+`<div class="actions"><button class="outline" onclick="run=null;go(${exam?2:1})">Chọn lượt mới</button>${bad.length?'<button class="primary" onclick="start(run.a.filter(q=>!correct(q)))">Làm lại câu sai</button>':''}</div>`+a.map((q,i)=>`<div class="panel box"><div class="row"><b>Câu ${i+1} · ${lessons[q.l].title}</b>${saveButton(q)}</div><h3>${q.title}</h3><p>Bạn chọn · ${filled(q)?answer(q,run.v[q.id]):'—'}</p>${explain(q)}</div>`).join(''));scrollTo(0,0)
-}
-go(0)
-</script></html>
+</script>
+<script src="calculations.js?v=2"></script>
+<script src="questions.js?v=2"></script>
+<script src="reference.js?v=2"></script>
+<script src="review.js?v=2"></script>
+<script src="quiz.js?v=2"></script>
+</html>
