@@ -132,7 +132,7 @@ function library(){
  shell(hero('Dấu trang','Câu hỏi đã lưu','Các bài tính giữ nguyên bộ dữ liệu ở thời điểm lưu.')+`<div class="actions">
  <button class="outline" onclick="retryWrong()" ${state.wrong.length?'':'disabled'}>Luyện lại câu sai (${state.wrong.length})</button>
  ${a.length?`<button class="primary" onclick="start(materialize(state.saved,'saved'),false,{repeat:true})">Luyện ${a.length} câu đã lưu</button>`:''}</div>`+
- (a.length?a.map(q=>`<div class="panel box"><div class="row"><span class="green">${lessons[q.l].title}</span>${saveButton(q)}</div><h3>${q.title}</h3>${q.data||''}<div class="actions"><button class="outline" onclick="start(materialize([${q.id}],'saved'),false,{repeat:true})">Làm câu này</button></div></div>`).join(''):`<div class="panel box"><h2>Chưa lưu câu hỏi nào</h2><p>Chọn “Lưu câu” trong lúc làm bài để thêm vào đây.</p><button class="primary" onclick="go(1)">Luyện tập</button></div>`))
+ (a.length?a.map(q=>`<div class="panel box"><div class="row"><span class="green">${lessons[q.l].title}</span>${saveButton(q)}</div>${questionBody(q)}<div class="actions"><button class="outline" onclick="start(materialize([${q.id}],'saved'),false,{repeat:true})">Làm câu này</button></div></div>`).join(''):`<div class="panel box"><h2>Chưa lưu câu hỏi nào</h2><p>Chọn “Lưu câu” trong lúc làm bài để thêm vào đây.</p><button class="primary" onclick="go(1)">Luyện tập</button></div>`))
 }
 function filled(q){
  const v=run.v[q.id]
@@ -155,10 +155,14 @@ function record(q){
  state.stats[q.id]={ok}
  if(state.wrong.includes(q.id)===ok)toggle(state.wrong,q.id)
 }
-function answer(q,v){return q.num?typeof v==='number'?num(v,q.group?3:8):v.trim().replace('.',','):v.map(i=>q.opts[i]).join(' · ')}
+function answer(q,v){
+ if(!q.num)return v.map(i=>q.opts[i]).join(' · ')
+ const value=typeof v==='number'?num(v,q.group?3:8):v.trim().replace('.',',')
+ return value+(q.format==='percent'?'%':q.format==='bits'?' bit':'')
+}
 // Older saved questions and conceptual items keep their original IDs and topic links.
 function lookupFormula(q){
- const topic=q.topics[0]+1,txt=q.title+' '+q.why
+ const topic=q.topics[0]+1,txt=[q.data,q.title,q.why].join(' ')
  const references={
   1:{3:'central',4:/phương sai/i.test(txt)?'variance':'quart',5:/χ²/.test(txt)?'chi':/Spearman/.test(txt)?'spearman':'pearson'},
   2:{1:/thùng/.test(txt)?'smooth':'missing',2:'bins',3:'norm'},
@@ -190,14 +194,33 @@ function hint(){
  const q=run.a[run.i],k=run.hints[q.id]||0
  if(k<q.hints.length){run.hints[q.id]=k+1;question()}
 }
+const answerFormats={
+ number:'Nhập kết quả bằng số.',
+ integer:'Nhập một số nguyên.',
+ ratio:'Nhập tỉ lệ từ 0 đến 1, không đổi sang phần trăm.',
+ percent:'Nhập số phần trăm từ 0 đến 100, bỏ dấu %.',
+ coefficient:'Nhập hệ số từ −1 đến 1, giữ nguyên dấu.',
+ bits:'Nhập số bit, bỏ đơn vị.',
+ code:'Nhập một mã số theo quy ước trong đề.'
+}
+function questionBody(q,active=false){
+ const data=q.data?`<div class="raw"><span class="eyebrow">Dữ kiện</span>${q.data}</div>`:''
+ const title=`<h3${active?' id="prompt"':''}>${q.title}</h3>`
+ if(!q.num){
+  const instruction=q.tf?'Chọn Đúng hoặc Sai cho nhận định trên.':'Chọn đủ các đáp án đúng. Có thể chỉ có một đáp án đúng.'
+  return title+(active?`<p class="mut">${instruction}</p>`:'')
+ }
+ const rounding=q.group&&!q.exact?' Làm tròn ở bước cuối đến 3 chữ số thập phân nếu cần (±0,0005).':''
+ return data+title+`<p class="entry-guide"${active?' id="entry-guide"':''}><strong>${answerFormats[q.format]}</strong>${rounding}</p>`
+}
 function question(){
  const {a,i,exam,checked,v}=run,q=a[i],locked=checked[q.id],val=v[q.id]||[],level=run.hints[q.id]||0
- const instr=q.num?(q.group&&!q.exact?'Nhập số thập phân, làm tròn đến 3 chữ số sau dấu phẩy nếu cần. Sai số cho phép ±0,0005.':'Nhập kết quả chính xác, không kèm đơn vị.'):q.tf?'Chọn Đúng hoặc Sai cho nhận định trên.':'Chọn đủ các đáp án đúng. Có thể chỉ có một đáp án đúng.'
- const input=q.num?`<input type="text" inputmode="decimal" aria-labelledby="prompt" placeholder="Nhập kết quả" oninput="run.v[${q.id}]=this.value;navQs()" ${locked?'disabled':''}>`:
+ const whole=q.format==='integer'||q.format==='code'
+ const input=q.num?`<input type="text" inputmode="${whole?'numeric':'decimal'}" aria-labelledby="prompt" aria-describedby="entry-guide" placeholder="${whole?'Nhập số nguyên':'Dùng dấu phẩy hoặc dấu chấm'}" oninput="run.v[${q.id}]=this.value;navQs()" ${locked?'disabled':''}>`:
  q.opts.map((o,j)=>`<label class="choice ${locked?q.ans.includes(j)?'good':val.includes(j)?'bad':'':''}"><input type="${q.tf?'radio':'checkbox'}" name="choice" value="${j}" ${val.includes(j)?'checked':''} ${locked?'disabled':''} onchange="run.v[${q.id}]=Array.from(document.querySelectorAll('.choice input:checked'),e=>+e.value);navQs()">${o}</label>`).join('')
  shell(`<div class="row spread"><h2>${exam?'Thi thử':'Luyện tập'} <span class="timer"></span></h2><button class="outline" onclick="leave()">Thoát lượt</button></div>
  <div class="panel box"><div class="row"><span class="eyebrow">Câu ${i+1} / ${a.length}</span><span class="pill">${q.group?groups[q.group][1]:lessons[q.l].title}</span>${saveButton(q)}</div>
- <div class="raw">${q.data||''}</div><h3 id="prompt">${q.title}</h3><p class="mut">${instr}</p>
+ ${questionBody(q,true)}
  <div class="${q.tf?'binary':''}">${input}</div>
  <div class="alert" role="alert"></div>
  ${q.group&&!exam?`<div class="hintbar">${locked||level>=q.hints.length?'':`<button class="link" onclick="hint()">Gợi ý ${level+1}/${q.hints.length}</button>`}<button class="link" onclick="reroll()">↻ Đổi dữ liệu</button></div>
@@ -231,7 +254,7 @@ function result(){
  }).join('')
  shell(hero('Kết quả '+(exam?'thi thử':'luyện tập'),n+' / '+a.length+' câu đúng',(run.timedOut?'Hết giờ · ':'')+'Điểm '+num(score,2)+'/10 · '+bad.length+' câu sai hoặc bỏ trống')+`<div class="summary">${summary}</div>
  <div class="actions"><button class="outline" onclick="run=null;go(${tab})">Chọn lượt mới</button>${bad.length?'<button class="primary" onclick="start(run.a.filter(q=>!correct(q)),false,{repeat:true})">Làm lại câu sai</button>':''}</div>`+
- a.map((q,i)=>`<div class="panel box"><div class="row"><b>Câu ${i+1} · ${lessons[q.l].title}</b>${saveButton(q)}</div><div class="raw">${q.data||''}</div><h3>${q.title}</h3><p>Bạn chọn · ${filled(q)?answer(q,run.v[q.id]):'—'}</p>${explain(q)}</div>`).join(''))
+ a.map((q,i)=>`<div class="panel box"><div class="row"><b>Câu ${i+1} · ${lessons[q.l].title}</b>${saveButton(q)}</div>${questionBody(q)}<p>Bạn chọn · ${filled(q)?answer(q,run.v[q.id]):'—'}</p>${explain(q)}</div>`).join(''))
  scrollTo(0,0)
 }
 $('#printout').innerHTML=printSheets()

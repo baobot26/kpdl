@@ -66,7 +66,14 @@ label small{font-weight:400;font-size:13px}
 #exam details{box-shadow:none;margin:20px 0}
 #exam summary{font-size:15px}
 #exam .body{font-size:14px}
-.raw:not(:empty){margin:20px 0 14px;overflow-wrap:anywhere}
+.raw{margin:16px 0;padding:12px 16px;border-radius:10px;background:#f3f7f8;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.raw>.eyebrow{display:block;margin-bottom:4px}
+.raw>.scroll-table:first-of-type{margin-top:6px}
+.raw>.scroll-table{margin-bottom:8px}
+.raw>p:last-child{margin-bottom:0}
+.box h3:has(+.entry-guide){margin-bottom:6px}
+.box .entry-guide{margin:0 0 12px;font-size:14px;color:#50646e}
+.entry-guide strong{color:#09695e;font-weight:600}
 .box h3{overflow-wrap:anywhere}
 .hintbar{justify-content:space-between;margin:5px 0}
 .tip{color:#714919;border-left:3px solid #e3ad47;padding:7px 13px;background:#fffaee}
@@ -159,6 +166,8 @@ input[type=radio]{width:18px;height:18px;accent-color:var(--t)}
  .refs{gap:12px}
  .jumpbar{display:grid;grid-template-columns:1fr 1fr}
  .jumpbar button{font-size:12px;text-align:left;padding:8px}
+ .raw{padding:10px}
+ .raw .data th,.raw .data td{padding:6px 4px}
  .data th,.data td{padding:8px;font-size:13px}
  .cell{padding:7px;font-size:12px}
  .box .row{gap:6px}
